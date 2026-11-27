@@ -25,17 +25,17 @@
     "sync:atlas": "npm run extract:algae && npm run extract:supplements && npm run extract:glossary && npm run extract:about && npm run generate:llms && npm run build:atlas"
   },
   "dependencies": {
-    "next": "16.2.9",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "zod": "4.3.6"
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "25.5.0",
-    "@types/react": "19.2.14",
-    "@types/react-dom": "19.2.3",
-    "tsx": "4.21.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.15",
     "typescript": "5.9.3",
-    "vitest": "4.1.0"
+    "vitest": "4.1.12"
   }
 }
