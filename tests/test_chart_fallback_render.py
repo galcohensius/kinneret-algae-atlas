@@ -5,7 +5,6 @@ from __future__ import annotations
 import io
 import unittest
 from pathlib import Path
-from zipfile import ZipFile
 
 from PIL import Image
 
@@ -18,17 +17,9 @@ from algae_extractor.reader import (
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def _last_chart_part(raw_dir: Path) -> bytes | None:
-    """Return chart1.xml from the last source document, by filename, that embeds a chart.
-
-    The charted species has moved between documents, so discover the part instead of
-    pinning one file name.
-    """
-    for docx in sorted(raw_dir.glob("*.docx"), reverse=True):
-        with ZipFile(docx) as zf:
-            if "word/charts/chart1.xml" in zf.namelist():
-                return zf.read("word/charts/chart1.xml")
-    return None
+# word/charts/chart1.xml of "Peridinium gatunense 2026-11-19.docx", the last source document
+# that embedded a chart; no file under data/raw/ does since its Fig. 1 became a picture.
+CHART_FIXTURE = ROOT / "tests/fixtures/chart1.xml"
 
 
 class TestChartFallbackRender(unittest.TestCase):
@@ -38,10 +29,7 @@ class TestChartFallbackRender(unittest.TestCase):
         self.assertEqual(_excel_serial_to_year(25572), 1970)
 
     def test_renders_source_chart_with_axis_ink(self) -> None:
-        blob = _last_chart_part(ROOT / "data/raw")
-        self.assertIsNotNone(blob, "no data/raw/*.docx carries a word/charts/chart1.xml part")
-        assert blob is not None
-        png = _render_chart_to_png(blob)
+        png = _render_chart_to_png(CHART_FIXTURE.read_bytes())
         self.assertIsNotNone(png)
         assert png is not None
         image = Image.open(io.BytesIO(png)).convert("L")

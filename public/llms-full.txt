@@ -734,10 +734,10 @@ Species count: 45
 - Cell biovolume: 44,300 – 99,400 μm³, median: 67,000 μm³
 - Biovolume equation: V = 1.31 D².⁷⁸³⁵. Regression eqn. based on >400 measurements of both D and L with V computed for a prolate spheroid
 - Ecology (compact): From the beginning of monitoring in Lake Kinneret in the 1960s, the regular late-winter-spring bloom of P. gatunense was the most salient feature of the Kinneret phytoplankton (Zohary et al. 2014). Those intense blooms could be observed as…
-- Per-record citation: Zohary T, Alster A. Peridinium gatunense. 19 November 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/peridinium-gatunense/
+- Per-record citation: Zohary T, Alster A. Peridinium gatunense. 26 November 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/peridinium-gatunense/
 - Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
-- Record updated (source extraction): 2026-11-19
-- Source file: Peridinium gatunense 2026-11-19.docx
+- Record updated (source extraction): 2026-11-26
+- Source file: Peridinium gatunense 2026-11-26.docx
 
 ## Species: Chlamydomonas sp. Ehrenberg 1833
 - Slug: chlamydomonas-sp
