@@ -43,8 +43,7 @@ function renderSegmentContent(
   else content = <Fragment>{text}</Fragment>;
 
   if (!superscript && !subscript) return content;
-  // A true minus (as in L⁻¹, Cl⁻): correct typography, and no line break after it as after "-".
-  const scripted = renderSegmentContent(text.replace(/-/g, "−"), italic, bold);
+  const scripted = renderSegmentContent(text, italic, bold);
   return superscript ? <sup>{scripted}</sup> : <sub>{scripted}</sub>;
 }
 
