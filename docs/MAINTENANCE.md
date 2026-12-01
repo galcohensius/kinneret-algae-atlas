@@ -194,3 +194,21 @@ The site is a static export with client-side navigation, so the stock script wou
 only the first page of each visit. `app/components/VisitCounter.tsx` reports every later
 route change as well. This was added on 2026-09-08; per-page numbers before that date are
 landing pages only and are not comparable with later ones.
+
+## Search queries (Google Search Console)
+
+[Google Search Console](https://search.google.com/search-console) shows which Google
+searches lead people to the atlas (Performance report: queries, clicks and impressions per
+page). It needs no script or cookie on the site, so nothing in this repo wires it up.
+
+- The property is `kinneret-algae-atlas.org`, a Domain property verified on 2026-12-01.
+- Ownership is proven by a `google-site-verification=...` TXT record on `@` in the domain's
+  DNS at the registrar. **Keep that record**: Google rechecks it, and removing it drops the
+  verification.
+- The sitemap is submitted as `https://kinneret-algae-atlas.org/sitemap.xml` (a Domain
+  property needs the full URL). `app/sitemap.ts` generates it on every build, so new species
+  pages reach Google without resubmitting.
+- To give someone read access: Settings → Users and permissions → Add user → Restricted.
+
+Google Analytics is deliberately not used: it sets cookies and would need a consent banner,
+and GoatCounter plus Search Console cover what the atlas needs.
