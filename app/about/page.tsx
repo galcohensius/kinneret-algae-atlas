@@ -10,8 +10,7 @@ import CiteThisRecordBlock from "../components/CiteThisRecordBlock";
 import { RichText } from "../components/RichText";
 import StudyAreaBlock from "../components/StudyAreaBlock";
 import StudyAreaMapFigure from "../components/StudyAreaMapFigure";
-import { buildStudyAreaJsonLd } from "../../lib/study-area";
-import { absoluteUrl, socialPreviewMetadata } from "../../lib/site";
+import { absoluteUrl, DATASET_ID, socialPreviewMetadata } from "../../lib/site";
 
 export const metadata: Metadata = {
   title: "About",
@@ -53,12 +52,7 @@ export default async function AboutPage() {
       name: "Kinneret Algae Atlas",
       url: absoluteUrl("/"),
     },
-    about: {
-      "@type": "Dataset",
-      name: "Kinneret Algae Atlas",
-      url: absoluteUrl("/"),
-      spatialCoverage: buildStudyAreaJsonLd(),
-    },
+    about: { "@id": DATASET_ID },
   };
 
   return (

@@ -10,7 +10,7 @@ import RecentlyUpdatedLine from "./components/RecentlyUpdatedLine";
 import StudyAreaBlock from "./components/StudyAreaBlock";
 import { buildAtlasAttribution } from "../lib/cite-this-record";
 import { buildStudyAreaJsonLd } from "../lib/study-area";
-import { absoluteUrl, SITE_NAME, socialPreviewMetadata } from "../lib/site";
+import { absoluteUrl, CITE_ATLAS_PATH, DATASET_ID, SITE_NAME, socialPreviewMetadata } from "../lib/site";
 
 const HOME_DESCRIPTION =
   "Atlas of Kinneret microalgae by Dr. Tamar Zohary and Dr. Alla Alster, with species records, glossary definitions, and supplementary material.";
@@ -33,6 +33,7 @@ export default async function HomePage() {
   const datasetJsonLd = {
     "@context": "https://schema.org",
     "@type": "Dataset",
+    "@id": DATASET_ID,
     name: "Kinneret Algae Atlas",
     url: absoluteUrl("/"),
     description:
@@ -52,7 +53,8 @@ export default async function HomePage() {
       name: "Israel Oceanographic & Limnological Research",
     },
     citation: buildAtlasAttribution(),
-    license: "All rights reserved",
+    license: absoluteUrl(CITE_ATLAS_PATH),
+    copyrightNotice: "All rights reserved",
     spatialCoverage: buildStudyAreaJsonLd(),
     sameAs: [absoluteUrl("/about/"), absoluteUrl("/llms.txt")],
   };

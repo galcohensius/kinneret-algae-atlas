@@ -33,7 +33,7 @@ export default function CiteThisRecordBlock({
   const { lead, taxon, tail } = buildCitationParts(recordUpdatedIso, authors, record);
 
   return (
-    <section className="cite-this-record" aria-label={label}>
+    <section id="cite" className="cite-this-record" aria-label={label}>
       <p className="cite-this-record-text muted">
         <strong>{label}</strong> {lead}
         {taxon ? <TaxonItalicName taxon={taxon} /> : null}

@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 
 export const SITE_ORIGIN = "https://kinneret-algae-atlas.org";
 export const SITE_NAME = "Kinneret Algae Atlas";
+/** JSON-LD node id of the atlas Dataset, described in full on the home page only. */
+export const DATASET_ID = `${SITE_ORIGIN}/#dataset`;
+/** The "Cite this website as" block; the Dataset's `license` points here. */
+export const CITE_ATLAS_PATH = "/about/#cite";
 
 /** Site-wide fallback social preview image. */
 const DEFAULT_PREVIEW_IMAGE = "/kinneret-lake.jpg";

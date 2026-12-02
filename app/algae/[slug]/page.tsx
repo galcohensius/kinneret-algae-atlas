@@ -34,7 +34,7 @@ import {
   type PlateFigureSlot,
 } from "../../../lib/partition-plate-images";
 import { buildCitationBundle } from "../../../lib/cite-this-record";
-import { absoluteUrl, socialPreviewMetadata } from "../../../lib/site";
+import { absoluteUrl, DATASET_ID, socialPreviewMetadata } from "../../../lib/site";
 
 type AlgaeDetailPageProps = {
   params: Promise<{ slug: string }>;
@@ -261,11 +261,7 @@ export default async function AlgaeDetailPage({ params }: AlgaeDetailPageProps) 
     url: absoluteUrl(`/algae/${record.slug}/`),
     description: (sections.ecology ?? sections.morphological_features ?? "").trim().slice(0, 320),
     inDefinedTermSet: absoluteUrl("/#algae-index"),
-    isPartOf: {
-      "@type": "Dataset",
-      name: "Kinneret Algae Atlas",
-      url: absoluteUrl("/"),
-    },
+    isPartOf: { "@id": DATASET_ID },
     citation: [citation.recordCitation, citation.atlasAttribution],
   };
 
