@@ -1,5 +1,5 @@
 {
-  "count": 45,
+  "count": 46,
   "entries": [
     {
       "slug": "aulacoseira-granulata",
@@ -12,6 +12,10 @@
     {
       "slug": "stephanocyclus-meneghinianus",
       "searchHaystack": "stephanocyclus meneghinianus (kützing) kukikovskiy, genkal & kociolek 2022 stephanocyclus meneghinianus (kützing) kukikovskiy, genkal & kociolek 2022 cyclotella meneghiniana kützing 1844 bacillariophyta diatoms"
+    },
+    {
+      "slug": "euastrum-sp",
+      "searchHaystack": "euastrum sp. ehrenberg ex ralfs 1848 euastrum sp. ehrenberg ex ralfs 1848 charophyta charophytes"
     },
     {
       "slug": "mougeotia",

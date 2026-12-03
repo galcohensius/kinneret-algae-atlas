@@ -18,7 +18,7 @@ describe("visual-shape-group", () => {
     expect(classifyVisualShapeGroup(bySlug.get("mougeotia")!)).toBe("filamentous");
     expect(classifyVisualShapeGroup(bySlug.get("aulacoseira-granulata")!)).toBe("filamentous");
     expect(classifyVisualShapeGroup(bySlug.get("microcystis-aeruginosa")!)).toBe(
-      "colonial_cyanobacteria"
+      "colonial"
     );
     expect(classifyVisualShapeGroup(bySlug.get("eudorina-elegans")!)).toBe("coenobial");
     expect(classifyVisualShapeGroup(bySlug.get("pandorina-morum")!)).toBe("coenobial");
@@ -29,11 +29,17 @@ describe("visual-shape-group", () => {
     expect(classifyVisualShapeGroup(bySlug.get("tetraselmis-cordiformis")!)).toBe(
       "large_flagellate"
     );
-    expect(classifyVisualShapeGroup(bySlug.get("chrysochromulina-parva")!)).toBe(
-      "small_single_cell"
-    );
-    expect(classifyVisualShapeGroup(bySlug.get("plagioselmis-nannoplanctica")!)).toBe(
-      "small_single_cell"
-    );
+    for (const slug of ["chlamydomonas-sp", "chrysochromulina-parva", "plagioselmis-nannoplanctica"]) {
+      expect(classifyVisualShapeGroup(bySlug.get(slug)!), slug).toBe("small_flagellate");
+    }
+    for (const slug of [
+      "chroococcus-limneticus",
+      "chroococcus-minutus",
+      "chroococcus-turgidus",
+      "pantocsekiella-polymorpha",
+      "stephanocyclus-meneghinianus",
+    ]) {
+      expect(classifyVisualShapeGroup(bySlug.get(slug)!), slug).toBe("small_non_flagellated");
+    }
   });
 });

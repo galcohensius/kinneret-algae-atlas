@@ -1,0 +1,29 @@
+{
+  "slug": "euastrum-sp",
+  "scientific_name": "Euastrum sp. Ehrenberg ex Ralfs 1848",
+  "canonical_url": "https://kinneret-algae-atlas.org/algae/euastrum-sp/",
+  "taxonomy": {
+    "phylum": "Charophyta",
+    "class": "Zygnematophyceae",
+    "order": "Desmidiales"
+  },
+  "record_updated": "2026-12-03",
+  "citation": {
+    "per_record": "Zohary T, Alster A. Euastrum sp. 3 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/",
+    "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+  },
+  "key_fields": {
+    "organization": "single cells",
+    "cell_shape": "rectangular, with distinct median notches",
+    "cell_diameter_d": "10 – 15 μm, median: 12.5 μm (N=1050). Cell dimensions vary significantly over an annual cycle, making it necessary to measure it routinely.",
+    "cell_length_l": "14-19 µm, median: 17.1 μm",
+    "biovolume_per_cell": "1250-1750 μm³, median: 1500 μm³. Larger cell size in spring (March-April), smaller in the fall (Sep-Nov) (see Fig. 2b).",
+    "biovolume_equation": "V = D*L*0.4L. This is an over-simplification of its shape as a box with Z (depth) = 0.4 of its length, L, but this was used to make measurements and biovolume computation simpler without a major loss of accuracy for this infrequent species."
+  },
+  "narrative": {
+    "morphology": "Solitary cells, longer than broad, made of two connected semi-cells, with deep median constriction (isthmus) where semi-cell walls overlap, and a median notch (incision) in each apical semi-cell margin. Wave-shaped lateral margins. Large round protuberance (raised area) at the center of each semi-cell. One chloroplast per semi-cell with one or more pyrenoids. Nucleus in isthmus. Oval to elliptical in apical view, with broadened middle region. (Plate 1).\nAsexual reproduction by cell division and new semi-cell morphogenesis characteristic of Cosmarium-type desmids. Sexual reproduction by conjugation. Conjugating cells pair and form gelatinous envelope. Gametes fuse between gametangia. Mature zygospores globose to ellipsoidal with many short, acute spines or mamillate protuberances.\nSeveral hundreds of species and varieties of Euastrum are known, we are uncertain about the exact species allocation of the Kinneret Euastrum. The species we consider are E. denticulatum and E. denticulatum var. rectangulare (but the Kinneret Euastrum is smaller in size than both). However, we are certain that we only see a single species. We will try to isolate it into a lab culture and identify it using molecular tools.",
+    "ecology": "Euastrum sp. appeared for the first time in Lake Kinneret in January 2006; it was never seen in the lake beforehand (Fig. 1). Given its unique shape, it is unlikely that it was previously present but misidentified. Hence, this is one of the newer species in the lake. Highest abundances of up to 250 cells mL⁻¹ were recorded in 2006, shortly after its first appearance. Since 2010, its abundance has declined, and since 2016 it is rare (Fig. 1). It is an autumn species, present in the water from August till November (Fig. 2). The rare individuals found from March to June are larger in size than the more abundant fall individuals (Fig. 2).\nEuastrum is known to flourish in acidic, oligotrophic aquatic habitats or bogs, so its presence in the Lake Kunnert plankton is uncommon.",
+    "environmental_conditions": "Euastrum tends to be more abundant at water levels lower than -211 m a.m.s.l., when the euphotic zone (zₑᵤ) is deeper than 6 m (=relatively high transparency), at the full range of water temperatures, at chloride ranging 230–280 mg L⁻¹, alkalinity >100 mg L⁻¹, pH ranging 7.7–9.0, DON< 0.3 mg L⁻¹, TDP <10 µg L⁻¹ (Fig. 3).",
+    "further_reading": ""
+  }
+}

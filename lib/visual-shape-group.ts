@@ -1,26 +1,38 @@
 import type { AlgaeRecord } from "./algae-types";
 
-/** Shape clusters for the visual index (user-defined morphology groups). */
+/** Shape clusters for the visual index (morphology groups defined by Dr. Zohary). */
 export type VisualShapeGroup =
   | "filamentous"
-  | "colonial_cyanobacteria"
+  | "colonial"
   | "coenobial"
   | "large_flagellate"
-  | "small_single_cell"
+  | "small_flagellate"
+  | "small_non_flagellated"
   | "other";
 
 export const VISUAL_SHAPE_GROUP_ORDER: VisualShapeGroup[] = [
   "filamentous",
-  "colonial_cyanobacteria",
+  "colonial",
   "coenobial",
   "large_flagellate",
-  "small_single_cell",
+  "small_flagellate",
+  "small_non_flagellated",
   "other",
 ];
 
-const SMALL_SINGLE_CELL_SLUGS = new Set([
+const SMALL_FLAGELLATE_SLUGS = new Set([
+  "chlamydomonas-sp",
   "chrysochromulina-parva",
   "plagioselmis-nannoplanctica",
+]);
+
+/** Small non-flagellated single cells, including Chroococcus that also form small colonies. */
+const SMALL_NON_FLAGELLATED_SLUGS = new Set([
+  "chroococcus-limneticus",
+  "chroococcus-minutus",
+  "chroococcus-turgidus",
+  "pantocsekiella-polymorpha",
+  "stephanocyclus-meneghinianus",
 ]);
 
 const LARGE_FLAGELLATE_SLUGS = new Set([
@@ -29,7 +41,6 @@ const LARGE_FLAGELLATE_SLUGS = new Set([
   "phacus-longicauda",
   "tetraselmis-cordiformis",
   "trachelomonas",
-  "chlamydomonas-sp",
 ]);
 
 function isColonialCyanobacterium(phylum: string, organization: string): boolean {
@@ -45,8 +56,12 @@ export function classifyVisualShapeGroup(record: AlgaeRecord): VisualShapeGroup 
   const organization = (record.sections.organization ?? "").trim().toLowerCase();
   const phylum = (record.sections.phylum ?? "").trim().toLowerCase();
 
-  if (SMALL_SINGLE_CELL_SLUGS.has(record.slug)) {
-    return "small_single_cell";
+  if (SMALL_FLAGELLATE_SLUGS.has(record.slug)) {
+    return "small_flagellate";
+  }
+
+  if (SMALL_NON_FLAGELLATED_SLUGS.has(record.slug)) {
+    return "small_non_flagellated";
   }
 
   if (organization.includes("filament")) {
@@ -58,7 +73,7 @@ export function classifyVisualShapeGroup(record: AlgaeRecord): VisualShapeGroup 
   }
 
   if (isColonialCyanobacterium(phylum, organization)) {
-    return "colonial_cyanobacteria";
+    return "colonial";
   }
 
   if (LARGE_FLAGELLATE_SLUGS.has(record.slug)) {
@@ -78,10 +93,11 @@ export function classifyVisualShapeGroup(record: AlgaeRecord): VisualShapeGroup 
 
 export const VISUAL_SHAPE_GROUP_LABELS: Record<VisualShapeGroup, string> = {
   filamentous: "Filamentous",
-  colonial_cyanobacteria: "Colonial cyanobacteria",
+  colonial: "Colonial",
   coenobial: "Coenobial",
   large_flagellate: "Large flagellated cells",
-  small_single_cell: "Small single cells",
+  small_flagellate: "Small flagellates",
+  small_non_flagellated: "Small non-flagellated single cells",
   other: "Other",
 };
 

@@ -1,5 +1,5 @@
 {
-  "count": 45,
+  "count": 46,
   "species": [
     {
       "slug": "umezakia-ovalisporum",
@@ -392,6 +392,21 @@
       }
     },
     {
+      "slug": "euastrum-sp",
+      "scientific_name": "Euastrum sp. Ehrenberg ex Ralfs 1848",
+      "canonical_url": "https://kinneret-algae-atlas.org/algae/euastrum-sp/",
+      "taxonomy": {
+        "phylum": "Charophyta",
+        "class": "Zygnematophyceae",
+        "order": "Desmidiales"
+      },
+      "record_updated": "2026-12-03",
+      "citation": {
+        "per_record": "Zohary T, Alster A. Euastrum sp. 3 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/",
+        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+      }
+    },
+    {
       "slug": "euglena",
       "scientific_name": "Euglena Ehrenberg 1830",
       "canonical_url": "https://kinneret-algae-atlas.org/algae/euglena/",
@@ -640,9 +655,9 @@
         "class": "Chlorophyceae",
         "order": "Volvocales"
       },
-      "record_updated": "2026-08-17",
+      "record_updated": "2026-12-02",
       "citation": {
-        "per_record": "Zohary T, Alster A. Chlamydomonas sp. 17 August 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/",
+        "per_record": "Zohary T, Alster A. Chlamydomonas sp. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     },
@@ -655,9 +670,9 @@
         "class": "Chlorophyceae",
         "order": "Volvocales"
       },
-      "record_updated": "2026-08-17",
+      "record_updated": "2026-12-02",
       "citation": {
-        "per_record": "Zohary T, Alster A. Eudorina elegans. 17 August 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/eudorina-elegans/",
+        "per_record": "Zohary T, Alster A. Eudorina elegans. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/eudorina-elegans/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     },
@@ -670,9 +685,9 @@
         "class": "Chlorophyceae",
         "order": "Volvocales"
       },
-      "record_updated": "2026-08-17",
+      "record_updated": "2026-12-02",
       "citation": {
-        "per_record": "Zohary T, Alster A. Pandorina morum. 17 August 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/pandorina-morum/",
+        "per_record": "Zohary T, Alster A. Pandorina morum. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/pandorina-morum/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     }
