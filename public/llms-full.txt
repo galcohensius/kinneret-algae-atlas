@@ -70,6 +70,22 @@ Species count: 46
 - Record updated (source extraction): 2026-11-19
 - Source file: Bangia atropurpurea 2026-11-19 .docx
 
+## Species: Chlamydomonas sp. Ehrenberg 1833
+- Slug: chlamydomonas-sp
+- Canonical URL: https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/
+- Taxonomy: phylum=Chlorophyta; class=Chlorophyceae; order=Volvocales
+- Habitat: plankton
+- Organization: flagellated single cells
+- Cell shape: spherical
+- Cell diameter (D): 7 – 13 μm, median: 10 μm (N=562).
+- Cell biovolume: 200 – 1300 μm³, median: 520 μm³.
+- Biovolume equation: Sphere V, μm³ = 4/3 π (D/2)³.
+- Ecology (compact): Abundance data for this taxon was heavily biased by the person counting it: Analyst 4 (1983 – 1995) counted more Chlamydomonas individuals in her samples than the two other analysts and Analyst 5 counted the least (Fig. 1). This “analyst e…
+- Per-record citation: Zohary T, Alster A. Chlamydomonas sp. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/
+- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
+- Record updated (source extraction): 2026-12-04
+- Source file: Chlamydomonas sp. 2026-12-04.docx
+
 ## Species: Aphanocapsa sp. Nägeli 1849
 - Slug: aphanocapsa-sp
 - Canonical URL: https://kinneret-algae-atlas.org/algae/aphanocapsa-sp/
@@ -470,13 +486,32 @@ Species count: 46
 - Cell shape: rectangular, with distinct median notches
 - Cell diameter (D): 10 – 15 μm, median: 12.5 μm (N=1050). Cell dimensions vary significantly over an annual cycle, making it necessary to measure it routinely.
 - Cell length (L): 14-19 µm, median: 17.1 μm
-- Cell biovolume: 1250-1750 μm³, median: 1500 μm³. Larger cell size in spring (March-April), smaller in the fall (Sep-Nov) (see Fig. 2b).
+- Cell biovolume: 1250-1750 μm³, median: 1500 μm³. Larger cell size in spring (March-April), smaller in the fall (Sep-Nov) (see Fig. 2)
 - Biovolume equation: V = D*L*0.4L. This is an over-simplification of its shape as a box with Z (depth) = 0.4 of its length, L, but this was used to make measurements and biovolume computation simpler without a major loss of accuracy for thi…
 - Ecology (compact): Euastrum sp. appeared for the first time in Lake Kinneret in January 2006; it was never seen in the lake beforehand (Fig. 1). Given its unique shape, it is unlikely that it was previously present but misidentified. Hence, this is one of th…
-- Per-record citation: Zohary T, Alster A. Euastrum sp. 3 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/
+- Per-record citation: Zohary T, Alster A. Euastrum sp. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/
 - Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
-- Record updated (source extraction): 2026-12-03
-- Source file: Euastrum 2026-12-02.docx
+- Record updated (source extraction): 2026-12-04
+- Source file: Euastrum 2026-12-04.docx
+
+## Species: Eudorina elegans Ehrenberg 1832
+- Slug: eudorina-elegans
+- Canonical URL: https://kinneret-algae-atlas.org/algae/eudorina-elegans/
+- Taxonomy: phylum=Chlorophyta; class=Chlorophyceae; order=Volvocales
+- Habitat: plankton
+- Organization: flagellated coenobia
+- Cell shape: spherical
+- Colony shape: spherical to ellipsoidal
+- Cell diameter (D): 4 – 10 μm, median: 6 μm (N=54).
+- Cell biovolume: 25 – 460 μm³, median: 100 μm³.
+- Biovolume equation: Sphere V, μm³ = 4/3 π (D/2)³
+- Colony diameter: 40-150 μm
+- Cells per colony: 4-16
+- Ecology (compact): Eudorina elegans is rare in our Kinneret samples, in 50 years of monitoring the species was counted <20 times, most of them since 2013 (Fig. 1).
+- Per-record citation: Zohary T, Alster A. Eudorina elegans. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/eudorina-elegans/
+- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
+- Record updated (source extraction): 2026-12-04
+- Source file: Eudorina 2026-12-04.docx
 
 ## Species: Euglena Ehrenberg 1830
 - Slug: euglena
@@ -722,6 +757,25 @@ Species count: 46
 - Record updated (source extraction): 2026-11-19
 - Source file: Mougeotia 2026-11-19.docx
 
+## Species: Pandorina morum (O. Müller) Bory 1826
+- Slug: pandorina-morum
+- Canonical URL: https://kinneret-algae-atlas.org/algae/pandorina-morum/
+- Taxonomy: phylum=Chlorophyta; class=Chlorophyceae; order=Volvocales
+- Habitat: plankton - littoral
+- Organization: flagellated coenobium
+- Cell shape: spherical
+- Colony shape: subspherical
+- Cell diameter (D): 8 – 17 μm
+- Cell biovolume: 40 – 400 μm³
+- Biovolume equation: Sphere V, μm³ = 4/3 π (D/2)³
+- Colony diameter: 20-60 μm
+- Cells per colony: 8-16
+- Ecology (compact): Pandorina morum is common in the littoral zone of Lake Kinneret, but practically never seen in the pelagic water. Hence there are no ecological data for it. The species is common in stratified shallow lakes rich in nitrate. The specimen in…
+- Per-record citation: Zohary T, Alster A. Pandorina morum. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/pandorina-morum/
+- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
+- Record updated (source extraction): 2026-12-04
+- Source file: Pandorina morum 2026-12-04.docx
+
 ## Species: Pantocsekiella polymorpha (Meyer & Håkansson) Kiss & Ács 2016
 - Slug: pantocsekiella-polymorpha
 - Canonical URL: https://kinneret-algae-atlas.org/algae/pantocsekiella-polymorpha/
@@ -755,60 +809,6 @@ Species count: 46
 - Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
 - Record updated (source extraction): 2026-11-26
 - Source file: Peridinium gatunense 2026-11-26.docx
-
-## Species: Chlamydomonas sp. Ehrenberg 1833
-- Slug: chlamydomonas-sp
-- Canonical URL: https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/
-- Taxonomy: phylum=Chlorophyta; class=Chlorophyceae; order=Volvocales
-- Habitat: plankton
-- Organization: flagellated single cells
-- Cell shape: spherical
-- Cell diameter (D): 7 – 13 μm, median: 10 μm (N=562).
-- Cell biovolume: 200 – 1300 μm³, median: 520 μm³.
-- Biovolume equation: Sphere V, μm³ = 4/3 π (D/2)³.
-- Ecology (compact): Abundance data for this taxon was heavily biased by the person counting it: Analyst 4 (1983 – 1995) counted more Chlamydomonas individuals in her samples than the two other analysts and Analyst 5 counted the least (Fig. 1). This “analyst e…
-- Per-record citation: Zohary T, Alster A. Chlamydomonas sp. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/
-- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
-- Record updated (source extraction): 2026-12-02
-- Source file: Volvocales 2026-12-03.docx
-
-## Species: Eudorina elegans Ehrenberg 1832
-- Slug: eudorina-elegans
-- Canonical URL: https://kinneret-algae-atlas.org/algae/eudorina-elegans/
-- Taxonomy: phylum=Chlorophyta; class=Chlorophyceae; order=Volvocales
-- Habitat: plankton
-- Organization: flagellated coenobia
-- Cell shape: spherical
-- Colony shape: spherical to ellipsoidal
-- Cell diameter (D): 4 – 10 μm, median: 6 μm (N=54).
-- Cell biovolume: 25 – 460 μm³, median: 100 μm³.
-- Biovolume equation: Sphere V, μm³ = 4/3 π (D/2)³
-- Colony diameter: 40-150 μm
-- Cells per colony: 4-16
-- Ecology (compact): Eudorina elegans is rare in our Kinneret samples, in 50 years of monitoring the species was counted <20 times, most of them since 2013 (Fig. 1).
-- Per-record citation: Zohary T, Alster A. Eudorina elegans. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/eudorina-elegans/
-- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
-- Record updated (source extraction): 2026-12-02
-- Source file: Volvocales 2026-12-03.docx
-
-## Species: Pandorina morum (O. Müller) Bory 1826
-- Slug: pandorina-morum
-- Canonical URL: https://kinneret-algae-atlas.org/algae/pandorina-morum/
-- Taxonomy: phylum=Chlorophyta; class=Chlorophyceae; order=Volvocales
-- Habitat: plankton - littoral
-- Organization: flagellated coenobia
-- Cell shape: spherical
-- Colony shape: subspherical
-- Cell diameter (D): 8 – 17 μm
-- Cell biovolume: 40 – 400 μm³
-- Biovolume equation: Sphere V, μm³ = 4/3 π (D/2)³.
-- Colony diameter: 20-60 μm
-- Cells per colony: 8-16
-- Ecology (compact): Pandorina morum is common in the littoral zone of Lake Kinneret, but practically never seen in the pelagic water. Hence there are no ecological data for it. The species is common in stratified shallow lakes rich in nitrate. The specimen in…
-- Per-record citation: Zohary T, Alster A. Pandorina morum. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/pandorina-morum/
-- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
-- Record updated (source extraction): 2026-12-02
-- Source file: Volvocales 2026-12-03.docx
 
 ## Glossary
 - Canonical URL: https://kinneret-algae-atlas.org/glossary/

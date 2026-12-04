@@ -36,10 +36,17 @@ describe("visual-shape-group", () => {
       "chroococcus-limneticus",
       "chroococcus-minutus",
       "chroococcus-turgidus",
+      "colacium",
       "pantocsekiella-polymorpha",
       "stephanocyclus-meneghinianus",
     ]) {
       expect(classifyVisualShapeGroup(bySlug.get(slug)!), slug).toBe("small_non_flagellated");
     }
+    expect(classifyVisualShapeGroup(bySlug.get("euastrum-sp")!)).toBe("complex_irregular");
+  });
+
+  it("places every species in a named group, leaving Other empty", () => {
+    const unplaced = records.filter((r) => classifyVisualShapeGroup(r) === "other").map((r) => r.slug);
+    expect(unplaced).toEqual([]);
   });
 });

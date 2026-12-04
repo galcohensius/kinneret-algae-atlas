@@ -2756,6 +2756,336 @@
     }
   },
   {
+    "scientific_name": "Chlamydomonas sp. Ehrenberg 1833",
+    "images": [
+      "/algae-images/chlamydomonas-sp/thumbnail-1.jpg",
+      "/algae-images/chlamydomonas-sp/plate-1.jpg",
+      "/algae-images/chlamydomonas-sp/plate-2.jpg",
+      "/algae-images/chlamydomonas-sp/figure-1.png",
+      "/algae-images/chlamydomonas-sp/figure-2.png"
+    ],
+    "image_captions": [
+      "",
+      "Plate 1. Chlamydomonas sp. from Lake Kinneret (not identified to species level). Photo by Alla Alster.",
+      "Plate 2. Several cells of Chlamydomonas sp. from Lake Kinneret. Two flagella are seen in some of them and a hyaline sheath can be seen surrounding the middle cell. Photo by Alla Alster.",
+      "Figure 1. Time series of mean epilimnion cell abundance of Chlamydomonas sp. in Lake Kinneret, 1983-2020. An analyst effect is apparent in the data.",
+      "Figure 2. The annual pattern of water column cell abundance (left) and volume per cell (right) of Chlamydomonas in Lake Kinneret, based on data for 2013-2020 (=Analyst 6 of Fig. 1). Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively."
+    ],
+    "image_captions_rich": [
+      [],
+      [
+        {
+          "text": "Plate 1. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. from Lake Kinneret (not identified to species level). Photo by Alla Alster.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 2. Several cells of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. from Lake Kinneret. Two flagella are seen in some of them and a hyaline sheath can be seen surrounding the middle cell. Photo by Alla Alster.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 1. Time series of mean epilimnion cell abundance of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. in Lake Kinneret, 1983-2020. An analyst effect is apparent in the data.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 2. The annual pattern of water column cell abundance (left) and volume per cell (right) of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " in Lake Kinneret, based on data for 2013-2020 (=Analyst 6 of Fig. 1). Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    ],
+    "sections": {
+      "phylum": "Chlorophyta",
+      "class": "Chlorophyceae",
+      "order": "Volvocales",
+      "habitat": "plankton",
+      "organization": "flagellated single cells",
+      "color": "green",
+      "cell_shape": "spherical",
+      "cell_diameter_d": "7 – 13 μm, median: 10 μm (N=562).",
+      "biovolume_per_cell": "200 – 1300 μm³, median: 520 μm³.",
+      "biovolume_equation": "Sphere V, μm³ = 4/3 π (D/2)³.",
+      "morphological_features": "Spherical flagellated green single cells, with two flagella about same length as cell (Plates 1, 2) and a cup-shaped chloroplast. A hyaline sheath can be seen sometimes (Plate 2). Several hundreds of species of Chlamydomonas were described, they are difficult to distinguish to species level by light microscopy, we did not identify the species of Kinneret Chlamydomonas, it is possible that there is more than one species.",
+      "distinctive_attributes": "small bi-flagellated single cells with cup-shaped chloroplast.",
+      "ecology": "Abundance data for this taxon was heavily biased by the person counting it: Analyst 4 (1983 – 1995) counted more Chlamydomonas individuals in her samples than the two other analysts and Analyst 5 counted the least (Fig. 1). This “analyst effect”, dominant to other pattern in the cell abundance data, is a big limitation of long-term phytoplankton data sets based on microscope counts, it is not unique to Lake Kinneret. The discrepancies between analysts exist for all species, but at varying levels, depending on the taxon being counted: species that are easier to misidentify are more susceptible. For the annual cycle (Fig. 2) we present only data counted by Technician 3. It shows Chlamydomonas spp. are present in the water at all times of the year, with a tendency to higher abundance from October till February. Cell size remains close to constant over time, with no apparent annual pattern.",
+      "environmental_conditions": "The Kinneret data for Chlamydomonas for 2013-2020 (Analyst 6) do not show distinct correlations with any of the environmental factors we examined: it seems indifferent to water temperature, mixed layer depth, euphotic depth, Secchi depth, chloride, nutrients (not shown). A possible reason is that probably several species of Chlamydomonas are aggregated in our dataset.",
+      "further_reading": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302."
+    },
+    "sections_rich": {
+      "phylum": [
+        {
+          "text": "Chlorophyta",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "class": [
+        {
+          "text": "Chlorophyceae",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "order": [
+        {
+          "text": "Volvocales",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "habitat": [
+        {
+          "text": "plankton",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "organization": [
+        {
+          "text": "flagellated single cells",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "color": [
+        {
+          "text": "green",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_shape": [
+        {
+          "text": "spherical",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_diameter_d": [
+        {
+          "text": "7 – 13 μm, median: 10 μm (N=562).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_per_cell": [
+        {
+          "text": "200 – 1300 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", median: 520 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ".",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_equation": [
+        {
+          "text": "Sphere V, μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " = 4/3 π (D/2)",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ".",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "morphological_features": [
+        {
+          "text": "Spherical flagellated green single cells, with two flagella about same length as cell (Plates 1, 2) and a cup-shaped chloroplast. A hyaline sheath can be seen sometimes (Plate 2). Several hundreds of species of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " were described, they are difficult to distinguish to species level by light microscopy, we did not identify the species of Kinneret ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ", it is possible that there is more than one species.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "distinctive_attributes": [
+        {
+          "text": "small bi-flagellated single cells with cup-shaped chloroplast.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "ecology": [
+        {
+          "text": "Abundance data for this taxon was heavily biased by the person counting it: Analyst 4 (1983 – 1995) counted more ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " individuals in her samples than the two other analysts and Analyst 5 counted the least (Fig. 1). This “analyst effect”, dominant to other pattern in the cell abundance data, is a big limitation of long-term phytoplankton data sets based on microscope counts, it is not unique to Lake Kinneret. The discrepancies between analysts exist for all species, but at varying levels, depending on the taxon being counted: species that are easier to misidentify are more susceptible. For the annual cycle (Fig. 2) we present only data counted by Technician 3. It shows ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " spp. are present in the water at all times of the year, with a tendency to higher abundance from October till February",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " Cell size remains close to constant over time, with no apparent annual pattern.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "environmental_conditions": [
+        {
+          "text": "The Kinneret data for ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " for 2013-2020 (Analyst 6) do not show distinct correlations with any of the environmental factors we examined: it seems indifferent to water temperature, mixed layer depth, euphotic depth, Secchi depth, chloride, nutrients (not shown). A possible reason is that probably several species of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Chlamydomonas",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " are aggregated in our dataset.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "further_reading": [
+        {
+          "text": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    },
+    "metadata": {
+      "source_file": "Chlamydomonas sp. 2026-12-04.docx",
+      "record_updated": "2026-12-04"
+    }
+  },
+  {
     "scientific_name": "Aphanocapsa sp. Nägeli 1849",
     "images": [
       "/algae-images/aphanocapsa-sp/thumbnail-1.jpg",
@@ -15019,12 +15349,12 @@
       "cell_shape": "rectangular, with distinct median notches",
       "cell_diameter_d": "10 – 15 μm, median: 12.5 μm (N=1050). Cell dimensions vary significantly over an annual cycle, making it necessary to measure it routinely.",
       "cell_length_l": "14-19 µm, median: 17.1 μm",
-      "biovolume_per_cell": "1250-1750 μm³, median: 1500 μm³. Larger cell size in spring (March-April), smaller in the fall (Sep-Nov) (see Fig. 2b).",
-      "biovolume_equation": "V = D*L*0.4L. This is an over-simplification of its shape as a box with Z (depth) = 0.4 of its length, L, but this was used to make measurements and biovolume computation simpler without a major loss of accuracy for this infrequent species.",
+      "biovolume_per_cell": "1250-1750 μm³, median: 1500 μm³. Larger cell size in spring (March-April), smaller in the fall (Sep-Nov) (see Fig. 2)",
+      "biovolume_equation": "V = D*L*0.4L. This is an over-simplification of its shape as a box with Z (depth) = 0.4 of its length, L, but this was used to make measurements and biovolume computation simpler without a major loss of accuracy for this infrequent species",
       "morphological_features": "Solitary cells, longer than broad, made of two connected semi-cells, with deep median constriction (isthmus) where semi-cell walls overlap, and a median notch (incision) in each apical semi-cell margin. Wave-shaped lateral margins. Large round protuberance (raised area) at the center of each semi-cell. One chloroplast per semi-cell with one or more pyrenoids. Nucleus in isthmus. Oval to elliptical in apical view, with broadened middle region. (Plate 1).\nAsexual reproduction by cell division and new semi-cell morphogenesis characteristic of Cosmarium-type desmids. Sexual reproduction by conjugation. Conjugating cells pair and form gelatinous envelope. Gametes fuse between gametangia. Mature zygospores globose to ellipsoidal with many short, acute spines or mamillate protuberances.\nSeveral hundreds of species and varieties of Euastrum are known, we are uncertain about the exact species allocation of the Kinneret Euastrum. The species we consider are E. denticulatum and E. denticulatum var. rectangulare (but the Kinneret Euastrum is smaller in size than both). However, we are certain that we only see a single species. We will try to isolate it into a lab culture and identify it using molecular tools.",
       "distinctive_attributes": "two connected semi-cells forming a decorated rectangle, with a median notch, wavy sides, and a circular raised central area.",
-      "ecology": "Euastrum sp. appeared for the first time in Lake Kinneret in January 2006; it was never seen in the lake beforehand (Fig. 1). Given its unique shape, it is unlikely that it was previously present but misidentified. Hence, this is one of the newer species in the lake. Highest abundances of up to 250 cells mL⁻¹ were recorded in 2006, shortly after its first appearance. Since 2010, its abundance has declined, and since 2016 it is rare (Fig. 1). It is an autumn species, present in the water from August till November (Fig. 2). The rare individuals found from March to June are larger in size than the more abundant fall individuals (Fig. 2).\nEuastrum is known to flourish in acidic, oligotrophic aquatic habitats or bogs, so its presence in the Lake Kunnert plankton is uncommon.",
-      "physiological_features": "Euastrum is known as a species of acidic oligotrophic waters, but in Kinneret it occurrs at pH 8-9 (Fig. 3).",
+      "ecology": "Euastrum sp. appeared for the first time in Lake Kinneret in January 2006; it was never seen in the lake beforehand (Fig. 1). Given its unique shape, it is unlikely that it was previously present but misidentified. Hence, this is one of the newer species in the lake. Highest abundances of up to 250 cells mL⁻¹ (data not shown) and biomass of up to 15 g m⁻² were recorded in 2006, shortly after its first appearance (Fig. 1). Since 2010, its abundance has declined, and since 2016 it is rare (Fig. 1). It is an autumn species, present in the water from August till November (Fig. 2). The rare individuals found from March to June are larger in size than the more abundant fall individuals (Fig. 2).\nEuastrum is known to flourish in acidic, oligotrophic aquatic habitats or bogs, so its presence in the Lake Kinneret plankton is uncommon.",
+      "physiological_features": "Euastrum is known as a species of acidic oligotrophic waters, but in Kinneret it occurs at pH 8-9 (Fig. 3).",
       "environmental_conditions": "Euastrum tends to be more abundant at water levels lower than -211 m a.m.s.l., when the euphotic zone (zₑᵤ) is deeper than 6 m (=relatively high transparency), at the full range of water temperatures, at chloride ranging 230–280 mg L⁻¹, alkalinity >100 mg L⁻¹, pH ranging 7.7–9.0, DON< 0.3 mg L⁻¹, TDP <10 µg L⁻¹ (Fig. 3)."
     },
     "sections_rich": {
@@ -15115,14 +15445,14 @@
           "superscript": true
         },
         {
-          "text": ". Larger cell size in spring (March-April), smaller in the fall (Sep-Nov) (see Fig. 2b).",
+          "text": ". Larger cell size in spring (March-April), smaller in the fall (Sep-Nov) (see Fig. 2)",
           "italic": false,
           "bold": false
         }
       ],
       "biovolume_equation": [
         {
-          "text": "V = D*L*0.4L. This is an over-simplification of its shape as a box with Z (depth) = 0.4 of its length, L, but this was used to make measurements and biovolume computation simpler without a major loss of accuracy for this infrequent species.",
+          "text": "V = D*L*0.4L. This is an over-simplification of its shape as a box with Z (depth) = 0.4 of its length, L, but this was used to make measurements and biovolume computation simpler without a major loss of accuracy for this infrequent species",
           "italic": false,
           "bold": false
         }
@@ -15249,7 +15579,18 @@
           "superscript": true
         },
         {
-          "text": " were recorded in 2006, shortly after its first appearance. Since 2010, its abundance has declined, and since 2016 it is rare (Fig. 1). It is an autumn species, present in the water from August till November (Fig. 2). The rare individuals found from March to June are larger in size than the more abundant fall individuals (Fig. 2).\n",
+          "text": " (data not shown) and biomass of up to 15 g m",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-2",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " were recorded in 2006, shortly after its first appearance (Fig. 1). Since 2010, its abundance has declined, and since 2016 it is rare (Fig. 1). It is an autumn species, present in the water from August till November (Fig. 2). The rare individuals found from March to June are larger in size than the more abundant fall individuals (Fig. 2).\n",
           "italic": false,
           "bold": false
         },
@@ -15259,7 +15600,7 @@
           "bold": false
         },
         {
-          "text": " is known to flourish in acidic, oligotrophic aquatic habitats or bogs, so its presence in the Lake Kunnert plankton is uncommon.",
+          "text": " is known to flourish in acidic, oligotrophic aquatic habitats or bogs, so its presence in the Lake Kinneret plankton is uncommon.",
           "italic": false,
           "bold": false
         }
@@ -15271,7 +15612,7 @@
           "bold": false
         },
         {
-          "text": " is known as a species of acidic oligotrophic waters, but in Kinneret it occurrs at pH 8-9 (Fig. 3).",
+          "text": " is known as a species of acidic oligotrophic waters, but in Kinneret it occurs at pH 8-9 (Fig. 3).",
           "italic": false,
           "bold": false
         }
@@ -15345,8 +15686,416 @@
       ]
     },
     "metadata": {
-      "source_file": "Euastrum 2026-12-02.docx",
-      "record_updated": "2026-12-03"
+      "source_file": "Euastrum 2026-12-04.docx",
+      "record_updated": "2026-12-04"
+    }
+  },
+  {
+    "scientific_name": "Eudorina elegans Ehrenberg 1832",
+    "images": [
+      "/algae-images/eudorina-elegans/thumbnail-1.jpg",
+      "/algae-images/eudorina-elegans/plate-1.jpg",
+      "/algae-images/eudorina-elegans/figure-1.png"
+    ],
+    "image_captions": [
+      "",
+      "Plate 1. Eudorina elegans from Lake Kinneret. Photo by Alla Alster.",
+      "Figure 1. Time series of the mean abundance of Eudorina elegans colonies in Lake Kinneret epilimnion, 2013-2020."
+    ],
+    "image_captions_rich": [
+      [],
+      [
+        {
+          "text": "Plate 1. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Eudorina",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "elegans",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " from Lake Kinneret. Photo by Alla Alster.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 1. Time series of the mean abundance of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Eudorina",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "elegans",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " colonies in Lake Kinneret epilimnion, 2013-2020.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    ],
+    "sections": {
+      "phylum": "Chlorophyta",
+      "class": "Chlorophyceae",
+      "order": "Volvocales",
+      "habitat": "plankton",
+      "organization": "flagellated coenobia",
+      "color": "green",
+      "cell_shape": "spherical",
+      "colony_shape": "spherical to ellipsoidal",
+      "cell_diameter_d": "4 – 10 μm, median: 6 μm (N=54).",
+      "biovolume_per_cell": "25 – 460 μm³, median: 100 μm³.",
+      "biovolume_equation": "Sphere V, μm³ = 4/3 π (D/2)³",
+      "colony_diameter": "40-150 μm",
+      "cells_per_colony": "4-16",
+      "morphological_features": "Eudorina elegans coenobia in Lake Kinneret are spherical or ellipsoidal, 60-200 μm in diameter, with 4 to 16 cells per colony. Individual cells are spherical or slightly pear-shaped, regularly arranged at periphery of a mucilaginous envelope. With cup-shaped chloroplast and up to 5 pyrenoids per cell, anterior eyespot, two contractile apical vacuoles. The two equal-length flagella are longer than the cell. They protrude through the mucilaginous envelope and enable movement of the colony as a single unit.",
+      "distinctive_attributes": "flagellated colonies, cells more or less evenly distributed within a common spherical envelope",
+      "ecology": "Eudorina elegans is rare in our Kinneret samples, in 50 years of monitoring the species was counted <20 times, most of them since 2013 (Fig. 1).",
+      "environmental_conditions": "The few times when Eudorina elegans was counted occurred at the full range of temperature, NO₃ and NH₄, when chlorophyll was < 500 mg m⁻², chloride > 230 mg L⁻¹, Zₑᵤ ranged 6-11 m, Secchi depth ranged 2-4 m, alkalinity was > 100 mg CaCO₃ L⁻¹, Ca > 44 mg L⁻¹, DON < 0.5 mg L⁻¹ and TDP < 100 μg L⁻¹"
+    },
+    "sections_rich": {
+      "phylum": [
+        {
+          "text": "Chlorophyta",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "class": [
+        {
+          "text": "Chlorophyceae",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "order": [
+        {
+          "text": "Volvocales",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "habitat": [
+        {
+          "text": "plankton",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "organization": [
+        {
+          "text": "flagellated coenobia",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "color": [
+        {
+          "text": "green",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_shape": [
+        {
+          "text": "spherical",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "colony_shape": [
+        {
+          "text": "spherical to ellipsoidal",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_diameter_d": [
+        {
+          "text": "4 – 10 μm, median: 6 μm (N=54).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_per_cell": [
+        {
+          "text": "25 – 460 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", median: 100 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ".",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_equation": [
+        {
+          "text": "Sphere V, μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " = 4/3 π (D/2)",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        }
+      ],
+      "colony_diameter": [
+        {
+          "text": "40-150 μm",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cells_per_colony": [
+        {
+          "text": "4-16",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "morphological_features": [
+        {
+          "text": "Eudorina",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "elegans",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " coenobia in Lake Kinneret are spherical or ellipsoidal, 60-200 μm in diameter, with 4 to 16 cells per colony. Individual cells are spherical or slightly pear-shaped, regularly arranged at periphery of a mucilaginous envelope. With cup-shaped chloroplast and up to 5 pyrenoids per cell, anterior eyespot, two contractile apical vacuoles. The two equal-length flagella are longer than the cell. They protrude through the mucilaginous envelope and enable movement of the colony as a single unit.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "distinctive_attributes": [
+        {
+          "text": "flagellated colonies, cells more or less evenly distributed within a common spherical envelope",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "ecology": [
+        {
+          "text": "Eudorina",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "elegans",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " is rare in our Kinneret samples, in 50 years of monitoring the species was counted <20 times, most of them since 2013 (Fig. 1).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "environmental_conditions": [
+        {
+          "text": "The few times when ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Eudorina",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "elegans",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " was counted occurred at the full range of temperature, NO",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "subscript": true
+        },
+        {
+          "text": " and NH",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "4",
+          "italic": false,
+          "bold": false,
+          "subscript": true
+        },
+        {
+          "text": ", when chlorophyll was < 500 mg m",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-2",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", chloride > 230 mg L",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", Z",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "eu",
+          "italic": false,
+          "bold": false,
+          "subscript": true
+        },
+        {
+          "text": " ranged 6-11 m, Secchi depth ranged 2-4 m, alkalinity was > 100 mg CaCO",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "subscript": true
+        },
+        {
+          "text": " L",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", Ca > 44 mg L",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", DON < 0.5 mg L",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " and TDP < 100 μg L",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        }
+      ]
+    },
+    "metadata": {
+      "source_file": "Eudorina 2026-12-04.docx",
+      "record_updated": "2026-12-04"
     }
   },
   {
@@ -22200,6 +22949,229 @@
     }
   },
   {
+    "scientific_name": "Pandorina morum (O. Müller) Bory 1826",
+    "images": [
+      "/algae-images/pandorina-morum/thumbnail-1.jpg",
+      "/algae-images/pandorina-morum/plate-1.jpg"
+    ],
+    "image_captions": [
+      "",
+      "Plate 1. A flagellated coenobium of Pandorina morum from the littoral of Lake Kinneret. Red eyespots are seen on three cells, flagella on four. Photo by Alla Alster."
+    ],
+    "image_captions_rich": [
+      [],
+      [
+        {
+          "text": "Plate 1. A flagellated coenobium of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Pandorina",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "morum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " from the littoral of Lake Kinneret. Red eyespots are seen on three cells, flagella on four. Photo by Alla Alster.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    ],
+    "sections": {
+      "phylum": "Chlorophyta",
+      "class": "Chlorophyceae",
+      "order": "Volvocales",
+      "habitat": "plankton - littoral",
+      "organization": "flagellated coenobium",
+      "color": "green",
+      "cell_shape": "spherical",
+      "colony_shape": "subspherical",
+      "cell_diameter_d": "8 – 17 μm",
+      "biovolume_per_cell": "40 – 400 μm³",
+      "biovolume_equation": "Sphere V, μm³ = 4/3 π (D/2)³",
+      "colony_diameter": "20-60 μm",
+      "cells_per_colony": "8-16",
+      "morphological_features": "The coenobium is made of 8 or 16 cells compressed into a dense spherical aggregate that is surrounded by an envelope of hyaline mucilage. Each cell has two equal-length flagella that are longer than the cell. With a cup-shaped chloroplast, 1 or more pyrenoids, 2 contractile vacuoles an anterior red eyespot.",
+      "distinctive_attributes": "flagellated colonies of densely packed cells, often with eyespots",
+      "ecology": "Pandorina morum is common in the littoral zone of Lake Kinneret, but practically never seen in the pelagic water. Hence there are no ecological data for it. The species is common in stratified shallow lakes rich in nitrate. The specimen in Plate 1 was collected at the shore by the Kinneret Limnological Institute in March 2006.",
+      "further_reading": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302."
+    },
+    "sections_rich": {
+      "phylum": [
+        {
+          "text": "Chlorophyta",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "class": [
+        {
+          "text": "Chlorophyceae",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "order": [
+        {
+          "text": "Volvocales",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "habitat": [
+        {
+          "text": "plankton - littoral",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "organization": [
+        {
+          "text": "flagellated coenobium",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "color": [
+        {
+          "text": "green",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_shape": [
+        {
+          "text": "spherical",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "colony_shape": [
+        {
+          "text": "subspherical",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_diameter_d": [
+        {
+          "text": "8 – 17 μm",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_per_cell": [
+        {
+          "text": "40 – 400 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        }
+      ],
+      "biovolume_equation": [
+        {
+          "text": "Sphere V, μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " = 4/3 π (D/2)",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        }
+      ],
+      "colony_diameter": [
+        {
+          "text": "20-60 μm",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cells_per_colony": [
+        {
+          "text": "8-16",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "morphological_features": [
+        {
+          "text": "The coenobium is made of 8 or 16 cells compressed into a dense spherical aggregate that is surrounded by an envelope of hyaline mucilage. Each cell has two equal-length flagella that are longer than the cell. With a cup-shaped chloroplast, 1 or more pyrenoids, 2 contractile vacuoles an anterior red eyespot.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "distinctive_attributes": [
+        {
+          "text": "flagellated colonies of densely packed cells, often with eyespots",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "ecology": [
+        {
+          "text": "Pandorina",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "morum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " is common in the littoral zone of Lake Kinneret, but practically never seen in the pelagic water. Hence there are no ecological data for it. The species is common in stratified shallow lakes rich in nitrate. The specimen in Plate 1 was collected at the shore by the Kinneret Limnological Institute in March 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "further_reading": [
+        {
+          "text": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    },
+    "metadata": {
+      "source_file": "Pandorina morum 2026-12-04.docx",
+      "record_updated": "2026-12-04"
+    }
+  },
+  {
     "scientific_name": "Pantocsekiella polymorpha (Meyer & Håkansson) Kiss & Ács 2016",
     "images": [
       "/algae-images/pantocsekiella-polymorpha/thumbnail-1.jpg",
@@ -25044,972 +26016,6 @@
     "metadata": {
       "source_file": "Peridinium gatunense 2026-11-26.docx",
       "record_updated": "2026-11-26"
-    }
-  },
-  {
-    "scientific_name": "Chlamydomonas sp. Ehrenberg 1833",
-    "images": [
-      "/algae-images/chlamydomonas-sp/thumbnail-1.jpg",
-      "/algae-images/chlamydomonas-sp/plate-1.jpg",
-      "/algae-images/chlamydomonas-sp/plate-2.jpg",
-      "/algae-images/chlamydomonas-sp/figure-1.png",
-      "/algae-images/chlamydomonas-sp/figure-2.png"
-    ],
-    "image_captions": [
-      "",
-      "Plate 1. Chlamydomonas sp. from Lake Kinneret (not identified to species level). Photo by Alla Alster.",
-      "Plate 2. Several cells of Chlamydomonas sp. from Lake Kinneret. Two flagella are seem in some of them and a hyaline sheath surrounding the middle cell. Photo by Alla Alster.",
-      "Figure 1. Time series of mean epilimnion cell abundance of Chlamydomonas sp. in Lake Kinneret, 1983-2020. An analyst effect is apparent in the data.",
-      "Figure 2. The annual pattern of water column cell abundance (left) and volume per cell (right) of Chlamydomonas in Lake Kinneret, based on data for 2013-2020 (=Analyst 6 of Fig. 1). Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively."
-    ],
-    "image_captions_rich": [
-      [],
-      [
-        {
-          "text": "Plate 1. ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " sp. from Lake Kinneret (not identified to species level). Photo by Alla Alster.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Plate 2. Several cells of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " sp. from Lake Kinneret. Two flagella are seem in some of them and a hyaline sheath surrounding the middle cell. Photo by Alla Alster.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Figure 1. Time series of mean epilimnion cell abundance of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " sp. in Lake Kinneret, 1983-2020. An analyst effect is apparent in the data.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Figure 2. The annual pattern of water column cell abundance (left) and volume per cell (right) of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " in Lake Kinneret, based on data for 2013-2020 (=Analyst 6 of Fig. 1). Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively.",
-          "italic": false,
-          "bold": false
-        }
-      ]
-    ],
-    "sections": {
-      "phylum": "Chlorophyta",
-      "class": "Chlorophyceae",
-      "order": "Volvocales",
-      "habitat": "plankton",
-      "organization": "flagellated single cells",
-      "color": "green",
-      "cell_shape": "spherical",
-      "cell_diameter_d": "7 – 13 μm, median: 10 μm (N=562).",
-      "biovolume_per_cell": "200 – 1300 μm³, median: 520 μm³.",
-      "biovolume_equation": "Sphere V, μm³ = 4/3 π (D/2)³.",
-      "morphological_features": "Spherical flagellated green single cells, with two flagella about same length as cell and a cup-shaped chloroplast (Plates 1, 2). A hyaline sheath can be seen sometimes (Plate 2). Several hundreds of species of Chlamydomonas were described, they are difficult to distinguish by light microscopy, we did not identify the Kinneret Chlamydomonas to species level, and it is possible that there is more than one species.",
-      "distinctive_attributes": "small bi-flagellated single cells with cup-shaped chloroplast.",
-      "ecology": "Abundance data for this taxon was heavily biased by the person counting it: Analyst 4 (1983 – 1995) counted more Chlamydomonas individuals in her samples than the two other analysts and Analyst 5 counted the least (Fig. 1). This “analyst effect”, dominant to other pattern in the cell abundance data, is a big limitation of long-term phytoplankton data sets based on microscope counts, it is not unique to Lake Kinneret. The discrepancies between analysts exist for all species, but at varying levels, depending on the taxon being counted: species that are easier to misidentify are more susceptible. For the annual cycle (Fig. 2) we present only data counted by Technician 3. It shows Chlamydomonas spp. are present in the water at all times of the year, with a tendency to higher abundance from October till February. Cell size remains close to constant over time, with no apparent annual pattern.",
-      "environmental_conditions": "The Kinneret data for Chlamydomonas for 2013-2020 (Analyst 6) do not show distinct correlations with any of the environmental factors we examined: it seems indifferent to water temperature, mixed layer depth, euphotic depth, Secchi depth, chloride, nutrients (not shown). A possible reason is that probably several species of Chlamydomonas are aggregated in our dataset.",
-      "further_reading": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302."
-    },
-    "sections_rich": {
-      "phylum": [
-        {
-          "text": "Chlorophyta",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "class": [
-        {
-          "text": "Chlorophyceae",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "order": [
-        {
-          "text": "Volvocales",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "habitat": [
-        {
-          "text": "plankton",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "organization": [
-        {
-          "text": "flagellated single cells",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "color": [
-        {
-          "text": "green",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_shape": [
-        {
-          "text": "spherical",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_diameter_d": [
-        {
-          "text": "7 – 13 μm, median: 10 μm (N=562).",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "biovolume_per_cell": [
-        {
-          "text": "200 – 1300 μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ", median: 520 μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ".",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "biovolume_equation": [
-        {
-          "text": "Sphere V, μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": " = 4/3 π (D/2)",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ".",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "morphological_features": [
-        {
-          "text": "Spherical flagellated green single cells, with two flagella about same length as cell and a cup-shaped chloroplast (Plates 1, 2). A hyaline sheath can be seen sometimes (Plate 2). Several hundreds of species of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " were described, they are difficult to distinguish by light microscopy, we did not identify the Kinneret ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " to species level, and it is possible that there is more than one species.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "distinctive_attributes": [
-        {
-          "text": "small bi-flagellated single cells with cup-shaped chloroplast.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "ecology": [
-        {
-          "text": "Abundance data for this taxon was heavily biased by the person counting it: Analyst 4 (1983 – 1995) counted more ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " individuals in her samples than the two other analysts and Analyst 5 counted the least (Fig. 1). This “analyst effect”, dominant to other pattern in the cell abundance data, is a big limitation of long-term phytoplankton data sets based on microscope counts, it is not unique to Lake Kinneret. The discrepancies between analysts exist for all species, but at varying levels, depending on the taxon being counted: species that are easier to misidentify are more susceptible. For the annual cycle (Fig. 2) we present only data counted by Technician 3. It shows ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " spp. are present in the water at all times of the year, with a tendency to higher abundance from October till February",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": ".",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " Cell size remains close to constant over time, with no apparent annual pattern.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "environmental_conditions": [
-        {
-          "text": "The Kinneret data for ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " for 2013-2020 (Analyst 6) do not show distinct correlations with any of the environmental factors we examined: it seems indifferent to water temperature, mixed layer depth, euphotic depth, Secchi depth, chloride, nutrients (not shown). A possible reason is that probably several species of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Chlamydomonas",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " are aggregated in our dataset.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "further_reading": [
-        {
-          "text": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302.",
-          "italic": false,
-          "bold": false
-        }
-      ]
-    },
-    "metadata": {
-      "source_file": "Volvocales 2026-12-03.docx",
-      "record_updated": "2026-12-02"
-    }
-  },
-  {
-    "scientific_name": "Eudorina elegans Ehrenberg 1832",
-    "images": [
-      "/algae-images/eudorina-elegans/thumbnail-1.jpg",
-      "/algae-images/eudorina-elegans/plate-1.jpg",
-      "/algae-images/eudorina-elegans/figure-1.png"
-    ],
-    "image_captions": [
-      "",
-      "Plate 1. Eudorina elegans from Lake Kinneret. Photo by Alla Alster.",
-      "Figure 1. Time series of the mean abundance of Eudorina elegans colonies in Lake Kinneret epilimnion, 2013-2020."
-    ],
-    "image_captions_rich": [
-      [],
-      [
-        {
-          "text": "Plate 1. ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Eudorina",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "elegans",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " from Lake Kinneret. Photo by Alla Alster.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Figure 1. Time series of the mean abundance of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Eudorina",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "elegans",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " colonies in Lake Kinneret epilimnion, 2013-2020.",
-          "italic": false,
-          "bold": false
-        }
-      ]
-    ],
-    "sections": {
-      "phylum": "Chlorophyta",
-      "class": "Chlorophyceae",
-      "order": "Volvocales",
-      "habitat": "plankton",
-      "organization": "flagellated coenobia",
-      "color": "green",
-      "cell_shape": "spherical",
-      "colony_shape": "spherical to ellipsoidal",
-      "cell_diameter_d": "4 – 10 μm, median: 6 μm (N=54).",
-      "biovolume_per_cell": "25 – 460 μm³, median: 100 μm³.",
-      "biovolume_equation": "Sphere V, μm³ = 4/3 π (D/2)³",
-      "colony_diameter": "40-150 μm",
-      "cells_per_colony": "4-16",
-      "morphological_features": "Eudorina elegans coenobia in Lake Kinneret are spherical or ellipsoidal, 60-200 μm in diameter, with 4 to 16 cells per colony. Individual cells are spherical or slightly pear-shaped, regularly arranged at periphery of a mucilaginous envelope. With cup-shaped chloroplast and up to 5 pyrenoids per cell, anterior eyespot, two contractile apical vacuoles. The two equal-length flagella are longer than the cell. They protrude through the mucilaginous envelope and enable movement of the colony as a single unit.",
-      "distinctive_attributes": "flagellated colonies, cells more or less evenly distributed within a common spherical envelope",
-      "ecology": "Eudorina elegans is rare in our Kinneret samples, in 50 years of monitoring the species was counted <20 times, most of them since 2013 (Fig. 1).",
-      "environmental_conditions": "The few times when Eudorina elegans was counted occurred at the full range of temperature, NO₃ and NH₄, when chlorophyll was < 500 mg m⁻², chloride > 230 mg L⁻¹, Zₑᵤ ranged 6-11 m, Secchi depth ranged 2-4 m, alkalinity was > 100 mg CaCO₃ L⁻¹, Ca > 44 mg L⁻¹, DON < 0.5 mg L⁻¹ and TDP < 100 μg L⁻¹"
-    },
-    "sections_rich": {
-      "phylum": [
-        {
-          "text": "Chlorophyta",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "class": [
-        {
-          "text": "Chlorophyceae",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "order": [
-        {
-          "text": "Volvocales",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "habitat": [
-        {
-          "text": "plankton",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "organization": [
-        {
-          "text": "flagellated coenobia",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "color": [
-        {
-          "text": "green",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_shape": [
-        {
-          "text": "spherical",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "colony_shape": [
-        {
-          "text": "spherical to ellipsoidal",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_diameter_d": [
-        {
-          "text": "4 – 10 μm, median: 6 μm (N=54).",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "biovolume_per_cell": [
-        {
-          "text": "25 – 460 μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ", median: 100 μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ".",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "biovolume_equation": [
-        {
-          "text": "Sphere V, μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": " = 4/3 π (D/2)",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        }
-      ],
-      "colony_diameter": [
-        {
-          "text": "40-150 μm",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cells_per_colony": [
-        {
-          "text": "4-16",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "morphological_features": [
-        {
-          "text": "Eudorina",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "elegans",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " coenobia in Lake Kinneret are spherical or ellipsoidal, 60-200 μm in diameter, with 4 to 16 cells per colony. Individual cells are spherical or slightly pear-shaped, regularly arranged at periphery of a mucilaginous envelope. With cup-shaped chloroplast and up to 5 pyrenoids per cell, anterior eyespot, two contractile apical vacuoles. The two equal-length flagella are longer than the cell. They protrude through the mucilaginous envelope and enable movement of the colony as a single unit.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "distinctive_attributes": [
-        {
-          "text": "flagellated colonies, cells more or less evenly distributed within a common spherical envelope",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "ecology": [
-        {
-          "text": "Eudorina",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "elegans",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " is rare in our Kinneret samples, in 50 years of monitoring the species was counted <20 times, most of them since 2013 (Fig. 1).",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "environmental_conditions": [
-        {
-          "text": "The few times when ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Eudorina",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "elegans",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " was counted occurred at the full range of temperature, NO",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "subscript": true
-        },
-        {
-          "text": " and NH",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "4",
-          "italic": false,
-          "bold": false,
-          "subscript": true
-        },
-        {
-          "text": ", when chlorophyll was < 500 mg m",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "-2",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ", chloride > 230 mg L",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "-1",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ", Z",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "eu",
-          "italic": false,
-          "bold": false,
-          "subscript": true
-        },
-        {
-          "text": " ranged 6-11 m, Secchi depth ranged 2-4 m, alkalinity was > 100 mg CaCO",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "subscript": true
-        },
-        {
-          "text": " L",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "-1",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ", Ca > 44 mg L",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "-1",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ", DON < 0.5 mg L",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "-1",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": " and TDP < 100 μg L",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "-1",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        }
-      ]
-    },
-    "metadata": {
-      "source_file": "Volvocales 2026-12-03.docx",
-      "record_updated": "2026-12-02"
-    }
-  },
-  {
-    "scientific_name": "Pandorina morum (O. Müller) Bory 1826",
-    "images": [
-      "/algae-images/pandorina-morum/thumbnail-1.jpg",
-      "/algae-images/pandorina-morum/plate-1.jpg"
-    ],
-    "image_captions": [
-      "",
-      "Plate 1. A flagellated coenobium of Pandorina morum from the littoral of Lake Kinneret. Red eyespots are seen on three cells, flagella on four. Photo by Alla Alster."
-    ],
-    "image_captions_rich": [
-      [],
-      [
-        {
-          "text": "Plate 1. A flagellated coenobium of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Pandorina",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "morum",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " from the littoral of Lake Kinneret. Red eyespots are seen on three cells, flagella on four. Photo by Alla Alster.",
-          "italic": false,
-          "bold": false
-        }
-      ]
-    ],
-    "sections": {
-      "phylum": "Chlorophyta",
-      "class": "Chlorophyceae",
-      "order": "Volvocales",
-      "habitat": "plankton - littoral",
-      "organization": "flagellated coenobia",
-      "color": "green",
-      "cell_shape": "spherical",
-      "colony_shape": "subspherical",
-      "cell_diameter_d": "8 – 17 μm",
-      "biovolume_per_cell": "40 – 400 μm³",
-      "biovolume_equation": "Sphere V, μm³ = 4/3 π (D/2)³.",
-      "colony_diameter": "20-60 μm",
-      "cells_per_colony": "8-16",
-      "morphological_features": "The coenobia are made of 8 or 16 cells compressed into a dense spherical aggregate that is surrounded by an envelope of hyaline mucilage. Each cell has two equal-length flagella that are longer than the cell. With a cup-shaped chloroplast, 1 or more pyrenoids, 2 contractile vacuoles an anterior red eyespot.",
-      "distinctive_attributes": "flagellated colonies of densely-packed cells, often with eyespots",
-      "ecology": "Pandorina morum is common in the littoral zone of Lake Kinneret, but practically never seen in the pelagic water. Hence there are no ecological data for it. The species is common in stratified shallow lakes rich in nitrate. The specimen in Plate 1 was collected at the shore by the Kinneret Limnological Institute in March 2006.",
-      "further_reading": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302."
-    },
-    "sections_rich": {
-      "phylum": [
-        {
-          "text": "Chlorophyta",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "class": [
-        {
-          "text": "Chlorophyceae",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "order": [
-        {
-          "text": "Volvocales",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "habitat": [
-        {
-          "text": "plankton - littoral",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "organization": [
-        {
-          "text": "flagellated coenobia",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "color": [
-        {
-          "text": "green",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_shape": [
-        {
-          "text": "spherical",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "colony_shape": [
-        {
-          "text": "subspherical",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_diameter_d": [
-        {
-          "text": "8 – 17 μm",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "biovolume_per_cell": [
-        {
-          "text": "40 – 400 μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        }
-      ],
-      "biovolume_equation": [
-        {
-          "text": "Sphere V, μm",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": " = 4/3 π (D/2)",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "3",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ".",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "colony_diameter": [
-        {
-          "text": "20-60 μm",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cells_per_colony": [
-        {
-          "text": "8-16",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "morphological_features": [
-        {
-          "text": "The coenobia are made of 8 or 16 cells compressed into a dense spherical aggregate that is surrounded by an envelope of hyaline mucilage. Each cell has two equal-length flagella that are longer than the cell. With a cup-shaped chloroplast, 1 or more pyrenoids, 2 contractile vacuoles an anterior red eyespot.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "distinctive_attributes": [
-        {
-          "text": "flagellated colonies of densely-packed cells, often with eyespots",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "ecology": [
-        {
-          "text": "Pandorina",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "morum",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " is common in the littoral zone of Lake Kinneret, but practically never seen in the pelagic water. Hence there are no ecological data for it. The species is common in stratified shallow lakes rich in nitrate. The specimen in Plate 1 was collected at the shore by the Kinneret Limnological Institute in March 2006.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "further_reading": [
-        {
-          "text": "Kaplan-Levy RN, Alster-Gloukhovski A, Benyamini Y, Zohary T. 2016. Lake Kinneret phytoplankton: integrating classical and molecular taxonomy. Hydrobiologia 764(1):283-302.",
-          "italic": false,
-          "bold": false
-        }
-      ]
-    },
-    "metadata": {
-      "source_file": "Volvocales 2026-12-03.docx",
-      "record_updated": "2026-12-02"
     }
   }
 ]

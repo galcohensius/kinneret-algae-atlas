@@ -47,6 +47,21 @@
       }
     },
     {
+      "slug": "chlamydomonas-sp",
+      "scientific_name": "Chlamydomonas sp. Ehrenberg 1833",
+      "canonical_url": "https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/",
+      "taxonomy": {
+        "phylum": "Chlorophyta",
+        "class": "Chlorophyceae",
+        "order": "Volvocales"
+      },
+      "record_updated": "2026-12-04",
+      "citation": {
+        "per_record": "Zohary T, Alster A. Chlamydomonas sp. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/",
+        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+      }
+    },
+    {
       "slug": "aphanocapsa-sp",
       "scientific_name": "Aphanocapsa sp. Nägeli 1849",
       "canonical_url": "https://kinneret-algae-atlas.org/algae/aphanocapsa-sp/",
@@ -400,9 +415,24 @@
         "class": "Zygnematophyceae",
         "order": "Desmidiales"
       },
-      "record_updated": "2026-12-03",
+      "record_updated": "2026-12-04",
       "citation": {
-        "per_record": "Zohary T, Alster A. Euastrum sp. 3 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/",
+        "per_record": "Zohary T, Alster A. Euastrum sp. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/",
+        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+      }
+    },
+    {
+      "slug": "eudorina-elegans",
+      "scientific_name": "Eudorina elegans Ehrenberg 1832",
+      "canonical_url": "https://kinneret-algae-atlas.org/algae/eudorina-elegans/",
+      "taxonomy": {
+        "phylum": "Chlorophyta",
+        "class": "Chlorophyceae",
+        "order": "Volvocales"
+      },
+      "record_updated": "2026-12-04",
+      "citation": {
+        "per_record": "Zohary T, Alster A. Eudorina elegans. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/eudorina-elegans/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     },
@@ -617,6 +647,21 @@
       }
     },
     {
+      "slug": "pandorina-morum",
+      "scientific_name": "Pandorina morum (O. Müller) Bory 1826",
+      "canonical_url": "https://kinneret-algae-atlas.org/algae/pandorina-morum/",
+      "taxonomy": {
+        "phylum": "Chlorophyta",
+        "class": "Chlorophyceae",
+        "order": "Volvocales"
+      },
+      "record_updated": "2026-12-04",
+      "citation": {
+        "per_record": "Zohary T, Alster A. Pandorina morum. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/pandorina-morum/",
+        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+      }
+    },
+    {
       "slug": "pantocsekiella-polymorpha",
       "scientific_name": "Pantocsekiella polymorpha (Meyer & Håkansson) Kiss & Ács 2016",
       "canonical_url": "https://kinneret-algae-atlas.org/algae/pantocsekiella-polymorpha/",
@@ -643,51 +688,6 @@
       "record_updated": "2026-11-26",
       "citation": {
         "per_record": "Zohary T, Alster A. Peridinium gatunense. 26 November 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/peridinium-gatunense/",
-        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
-      }
-    },
-    {
-      "slug": "chlamydomonas-sp",
-      "scientific_name": "Chlamydomonas sp. Ehrenberg 1833",
-      "canonical_url": "https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/",
-      "taxonomy": {
-        "phylum": "Chlorophyta",
-        "class": "Chlorophyceae",
-        "order": "Volvocales"
-      },
-      "record_updated": "2026-12-02",
-      "citation": {
-        "per_record": "Zohary T, Alster A. Chlamydomonas sp. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/chlamydomonas-sp/",
-        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
-      }
-    },
-    {
-      "slug": "eudorina-elegans",
-      "scientific_name": "Eudorina elegans Ehrenberg 1832",
-      "canonical_url": "https://kinneret-algae-atlas.org/algae/eudorina-elegans/",
-      "taxonomy": {
-        "phylum": "Chlorophyta",
-        "class": "Chlorophyceae",
-        "order": "Volvocales"
-      },
-      "record_updated": "2026-12-02",
-      "citation": {
-        "per_record": "Zohary T, Alster A. Eudorina elegans. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/eudorina-elegans/",
-        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
-      }
-    },
-    {
-      "slug": "pandorina-morum",
-      "scientific_name": "Pandorina morum (O. Müller) Bory 1826",
-      "canonical_url": "https://kinneret-algae-atlas.org/algae/pandorina-morum/",
-      "taxonomy": {
-        "phylum": "Chlorophyta",
-        "class": "Chlorophyceae",
-        "order": "Volvocales"
-      },
-      "record_updated": "2026-12-02",
-      "citation": {
-        "per_record": "Zohary T, Alster A. Pandorina morum. 2 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/pandorina-morum/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     }

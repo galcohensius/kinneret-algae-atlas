@@ -8,6 +8,7 @@ export type VisualShapeGroup =
   | "large_flagellate"
   | "small_flagellate"
   | "small_non_flagellated"
+  | "complex_irregular"
   | "other";
 
 export const VISUAL_SHAPE_GROUP_ORDER: VisualShapeGroup[] = [
@@ -17,6 +18,7 @@ export const VISUAL_SHAPE_GROUP_ORDER: VisualShapeGroup[] = [
   "large_flagellate",
   "small_flagellate",
   "small_non_flagellated",
+  "complex_irregular",
   "other",
 ];
 
@@ -26,14 +28,17 @@ const SMALL_FLAGELLATE_SLUGS = new Set([
   "plagioselmis-nannoplanctica",
 ]);
 
-/** Small non-flagellated single cells, including Chroococcus that also form small colonies. */
+/** Small non-flagellated single cells, including Chroococcus and Colacium that also form small colonies. */
 const SMALL_NON_FLAGELLATED_SLUGS = new Set([
   "chroococcus-limneticus",
   "chroococcus-minutus",
   "chroococcus-turgidus",
+  "colacium",
   "pantocsekiella-polymorpha",
   "stephanocyclus-meneghinianus",
 ]);
+
+const COMPLEX_IRREGULAR_SLUGS = new Set(["euastrum-sp"]);
 
 const LARGE_FLAGELLATE_SLUGS = new Set([
   "cryptomonas",
@@ -64,6 +69,10 @@ export function classifyVisualShapeGroup(record: AlgaeRecord): VisualShapeGroup 
     return "small_non_flagellated";
   }
 
+  if (COMPLEX_IRREGULAR_SLUGS.has(record.slug)) {
+    return "complex_irregular";
+  }
+
   if (organization.includes("filament")) {
     return "filamentous";
   }
@@ -88,6 +97,7 @@ export function classifyVisualShapeGroup(record: AlgaeRecord): VisualShapeGroup 
     return "large_flagellate";
   }
 
+  // Unplaced species; hidden while empty, which Dr. Zohary wants for now.
   return "other";
 }
 
@@ -98,6 +108,7 @@ export const VISUAL_SHAPE_GROUP_LABELS: Record<VisualShapeGroup, string> = {
   large_flagellate: "Large flagellated cells",
   small_flagellate: "Small flagellates",
   small_non_flagellated: "Small non-flagellated single cells",
+  complex_irregular: "Complex/irregular shapes",
   other: "Other",
 };
 
