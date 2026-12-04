@@ -339,7 +339,7 @@ export default async function AlgaeDetailPage({ params }: AlgaeDetailPageProps) 
         ) : null}
 
         {plateFigures.map((slot, idx) => (
-          <figure className="plate-figure" key={`${slot.src}-${idx}`}>
+          <figure className="plate-figure" key={idx}>
             <img
               src={slot.src}
               alt={galleryImageAlt(record.title, slot.src, idx)}

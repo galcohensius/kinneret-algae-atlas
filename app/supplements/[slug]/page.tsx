@@ -90,7 +90,7 @@ export default async function SupplementDetailPage({ params }: SupplementDetailP
           })}
 
           {plateFigures.map((slot, idx) => (
-            <figure className="plate-figure" key={`${slot.src}-${idx}`}>
+            <figure className="plate-figure" key={idx}>
               <img
                 src={slot.src}
                 alt={galleryImageAlt(supplement.title, slot.src, idx)}
