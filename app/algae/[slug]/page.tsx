@@ -59,6 +59,8 @@ const FIELD_LABELS: Record<string, string> = {
   colony_diameter: "Colony diameter",
   cells_per_colony: "Cells per colony",
   indicator_species: "Indicator species",
+  genus_name_meaning: "Genus name meaning",
+  species_name_meaning: "Species name meaning",
   morphological_features: "Morphological features",
   distinctive_attributes: "Distinctive features",
   ecology: "Ecology",
@@ -91,7 +93,9 @@ const QUICK_FACT_KEYS = [
   "cells_per_filament",
   "colony_diameter",
   "cells_per_colony",
-  "indicator_species"
+  "indicator_species",
+  "genus_name_meaning",
+  "species_name_meaning"
 ] as const;
 
 const QUICK_FACT_BODY_KEYS = QUICK_FACT_KEYS.filter((key) => key !== "previous_name_used");

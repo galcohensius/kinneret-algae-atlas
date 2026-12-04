@@ -388,6 +388,8 @@ FIELD_ORDER: list[tuple[str, list[str]]] = [
     ("colony_diameter", ["colony diameter"]),
     ("cells_per_colony", ["cells per colony", "cells/colony"]),
     ("indicator_species", ["indicator species"]),
+    ("genus_name_meaning", ["genus name meaning"]),
+    ("species_name_meaning", ["species name meaning"]),
     ("morphological_features", ["morphological features"]),
     (
         "distinctive_attributes",

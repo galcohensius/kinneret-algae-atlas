@@ -129,6 +129,30 @@ class TestFilamentLengthMarker(unittest.TestCase):
         self.assertEqual(plain["filament_length"], "Several centimeters")
 
 
+class TestNameMeaningFieldMarkers(unittest.TestCase):
+    def test_splits_name_meanings_before_morphological_features(self) -> None:
+        notes = (
+            "Indicator species: no "
+            "Genus name meaning: Microcystis - from Greek mikros (small) and kystis (bladder) "
+            "Species name meaning: flos-aquae - from Latin flos (flower) and aqua (water) "
+            "Morphological features: Colonies spherical."
+        )
+        plain, _styles = _normalize_structured_fields_rich(
+            {"notes": notes},
+            {"notes": [0] * len(notes)},
+        )
+        self.assertEqual(plain["indicator_species"], "no")
+        self.assertEqual(
+            plain["genus_name_meaning"],
+            "Microcystis - from Greek mikros (small) and kystis (bladder)",
+        )
+        self.assertEqual(
+            plain["species_name_meaning"],
+            "flos-aquae - from Latin flos (flower) and aqua (water)",
+        )
+        self.assertEqual(plain["morphological_features"], "Colonies spherical.")
+
+
 class TestColonyAndFilamentFieldMarkers(unittest.TestCase):
     def test_splits_colony_fields_from_single_blob(self) -> None:
         notes = (
