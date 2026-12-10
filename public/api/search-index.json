@@ -1,5 +1,5 @@
 {
-  "count": 46,
+  "count": 48,
   "entries": [
     {
       "slug": "aulacoseira-granulata",
@@ -12,6 +12,14 @@
     {
       "slug": "stephanocyclus-meneghinianus",
       "searchHaystack": "stephanocyclus meneghinianus (kützing) kukikovskiy, genkal & kociolek 2022 stephanocyclus meneghinianus (kützing) kukikovskiy, genkal & kociolek 2022 cyclotella meneghiniana kützing 1844 bacillariophyta diatoms"
+    },
+    {
+      "slug": "closterium-acerosum",
+      "searchHaystack": "closterium acerosum ehrenberg ex ralfs 1848 closterium acerosum ehrenberg ex ralfs 1848 charophyta charophytes"
+    },
+    {
+      "slug": "closterium-aciculare",
+      "searchHaystack": "closterium aciculare west & west 1904 closterium aciculare west & west 1904 charophyta charophytes"
     },
     {
       "slug": "euastrum-sp",

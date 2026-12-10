@@ -1,5 +1,5 @@
 {
-  "count": 46,
+  "count": 48,
   "species": [
     {
       "slug": "umezakia-ovalisporum",
@@ -163,6 +163,36 @@
       "record_updated": "2026-11-19",
       "citation": {
         "per_record": "Zohary T, Alster A. Radiocystis geminata. 19 November 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/radiocystis-geminata/",
+        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+      }
+    },
+    {
+      "slug": "closterium-acerosum",
+      "scientific_name": "Closterium acerosum Ehrenberg ex Ralfs 1848",
+      "canonical_url": "https://kinneret-algae-atlas.org/algae/closterium-acerosum/",
+      "taxonomy": {
+        "phylum": "Charophyta",
+        "class": "Zygnematophyceae",
+        "order": "Desmidiales"
+      },
+      "record_updated": "2026-12-05",
+      "citation": {
+        "per_record": "Zohary T, Alster A. Closterium acerosum. 5 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/closterium-acerosum/",
+        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+      }
+    },
+    {
+      "slug": "closterium-aciculare",
+      "scientific_name": "Closterium aciculare West & West 1904",
+      "canonical_url": "https://kinneret-algae-atlas.org/algae/closterium-aciculare/",
+      "taxonomy": {
+        "phylum": "Charophyta",
+        "class": "Zygnematophyceae",
+        "order": "Desmidiales"
+      },
+      "record_updated": "2026-12-09",
+      "citation": {
+        "per_record": "Zohary T, Alster A. Closterium aciculare. 9 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/closterium-aciculare/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     },
@@ -415,9 +445,9 @@
         "class": "Zygnematophyceae",
         "order": "Desmidiales"
       },
-      "record_updated": "2026-12-04",
+      "record_updated": "2026-12-10",
       "citation": {
-        "per_record": "Zohary T, Alster A. Euastrum sp. 4 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/",
+        "per_record": "Zohary T, Alster A. Euastrum sp. 10 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/euastrum-sp/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     },

@@ -1,0 +1,27 @@
+{
+  "slug": "closterium-acerosum",
+  "scientific_name": "Closterium acerosum Ehrenberg ex Ralfs 1848",
+  "canonical_url": "https://kinneret-algae-atlas.org/algae/closterium-acerosum/",
+  "taxonomy": {
+    "phylum": "Charophyta",
+    "class": "Zygnematophyceae",
+    "order": "Desmidiales"
+  },
+  "record_updated": "2026-12-05",
+  "citation": {
+    "per_record": "Zohary T, Alster A. Closterium acerosum. 5 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/closterium-acerosum/",
+    "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+  },
+  "key_fields": {
+    "organization": "elongated single cells",
+    "cell_shape": "elongated spindle",
+    "cell_diameter_d": "30–50 μm",
+    "cell_length_l": "300-600 µm"
+  },
+  "narrative": {
+    "morphology": "Large (40 x 450 µm) solitary cells, made of symmetrical semicells, with a slightly curved (10-20° of arc) outer margin and slightly concave inner margin and tapering gradually towards hyaline cell ends with terminal vacuoles. Chloroplasts with 3-4 longitudinal ridges, each with up to 10 pyrenoids in series lined up along the central axis. Central region with nucleus is often colorless (Plate 1).",
+    "ecology": "Closterium acerosum was recorded quite often but in small numbers (up to 3 cells mL⁻¹) during the early 1970s but after 1976 it became extremely rare and was never counted in our monitoring samples (Fig. 1). It is possible that this species was always rare, but the technician counting during 1973-1975 (Analyst 2) misidentified it.",
+    "environmental_conditions": "",
+    "further_reading": ""
+  }
+}

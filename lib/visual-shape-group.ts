@@ -38,7 +38,10 @@ const SMALL_NON_FLAGELLATED_SLUGS = new Set([
   "stephanocyclus-meneghinianus",
 ]);
 
-const COMPLEX_IRREGULAR_SLUGS = new Set(["euastrum-sp"]);
+const COMPLEX_IRREGULAR_SLUGS = new Set(["closterium-acerosum", "euastrum-sp"]);
+
+/** Single cells that Dr. Zohary groups with the filaments: thin and long, a filament to the untrained eye. */
+const FILAMENT_LIKE_SLUGS = new Set(["closterium-aciculare"]);
 
 const LARGE_FLAGELLATE_SLUGS = new Set([
   "cryptomonas",
@@ -73,7 +76,7 @@ export function classifyVisualShapeGroup(record: AlgaeRecord): VisualShapeGroup 
     return "complex_irregular";
   }
 
-  if (organization.includes("filament")) {
+  if (FILAMENT_LIKE_SLUGS.has(record.slug) || organization.includes("filament")) {
     return "filamentous";
   }
 
