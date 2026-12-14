@@ -6087,7 +6087,7 @@
       "cell_shape": "needle-shape",
       "cell_diameter_d": "2 – 7 μm, median: 4.8 μm (N=4000). Cell dimensions vary significantly over an annual cycle, making it necessary to measure it routinely",
       "cell_length_l": "200-500 µm, median: 370 μm (N=720)",
-      "biovolume_per_cell": "1000-5000 μm³, median: 2300 μm³ (N=720); larger cell size in winter-, smaller in summer (see Fig. 3)",
+      "biovolume_per_cell": "1000-5000 μm³, median: 2300 μm³ (N=720); larger cell size in winter, smaller in summer (see Fig. 3)",
       "biovolume_equation": "double cone, V = π/3 *(D/2)²*L",
       "genus_name_meaning": "Closterium – from Greek klosterion (small spindle)",
       "species_name_meaning": "aciculare – from Latin acicula (small needle)",
@@ -6185,7 +6185,7 @@
           "superscript": true
         },
         {
-          "text": " (N=720); larger cell size in winter-, smaller in summer (see Fig. 3)",
+          "text": " (N=720); larger cell size in winter, smaller in summer (see Fig. 3)",
           "italic": false,
           "bold": false
         }
