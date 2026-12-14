@@ -221,7 +221,7 @@ Species count: 48
 - Cell shape: needle-shape
 - Cell diameter (D): 2 – 7 μm, median: 4.8 μm (N=4000). Cell dimensions vary significantly over an annual cycle, making it necessary to measure it routinely
 - Cell length (L): 200-500 µm, median: 370 μm (N=720)
-- Cell biovolume: 1000-5000 μm³, median: 2300 μm³ (N=720); larger cell size in winter-spring (Jan-April), smaller in summer-fall (Jun-Nov) (see Fig. 2)
+- Cell biovolume: 1000-5000 μm³, median: 2300 μm³ (N=720); larger cell size in winter-, smaller in summer (see Fig. 3)
 - Biovolume equation: double cone, V = π/3 *(D/2)²*L
 - Ecology (compact): Closterium aciculare is a common component of the Kinneret plankton, it has been present since the onset of monitoring in 1970, being most abundant from 1998 till 2009 (Fig. 1). Nevertheless, its biomass contribution is small, usually <10…
 - Per-record citation: Zohary T, Alster A. Closterium aciculare. 14 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/closterium-aciculare/
