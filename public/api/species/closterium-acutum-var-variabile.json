@@ -1,0 +1,29 @@
+{
+  "slug": "closterium-acutum-var-variabile",
+  "scientific_name": "Closterium acutum var. variabile (Lemmermann) Willi Krieger 1935",
+  "canonical_url": "https://kinneret-algae-atlas.org/algae/closterium-acutum-var-variabile/",
+  "taxonomy": {
+    "phylum": "Charophyta",
+    "class": "Zygnematophyceae",
+    "order": "Desmidiales"
+  },
+  "record_updated": "2026-12-14",
+  "citation": {
+    "per_record": "Zohary T, Alster A. Closterium acutum var. variabile. 14 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/closterium-acutum-var-variabile/",
+    "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+  },
+  "key_fields": {
+    "organization": "single cells",
+    "cell_shape": "new moon",
+    "cell_diameter_d": "2 – 5.8 μm, median: 3.6 μm (N=2100)",
+    "cell_length_l": "53-99 µm, median: 78 μm (N=300)",
+    "biovolume_per_cell": "100-700 μm³, median: 270 μm³ (N=300)",
+    "biovolume_equation": "double cone, V = π/3 *(D/2)²*L, or our regression based on multiple measurements of D and L over several years: V=18.236*D².⁰⁷³⁶"
+  },
+  "narrative": {
+    "morphology": "Only the curved variety, var. variabile, of the species Closterium acutum is found in the Kinneret plankton. Cells 10-36 times longer than wide, mostly strongly curved, nearly semicircular (Plate 1) but the curvature is irregular, sometimes one semicell is curved, the other nearly straight, sigmoid forms are common (Plate 2). Cells are considerably shorter than those of C. aciculare (Plate 2).",
+    "ecology": "Closterium acutum was first recorded in 1970/71, then not recorded until 1986. Since 1987 it has been recorded consistently, with highest cell concentrations during the 1990s, peaking at ~6000 cells/mL in April 1996 (Fig. 1A). But typically, its abundance is much lower, rarely exceeding 300 cells/mL (Fig. 1B). Closterium acutum is an example of a species for which the Analyst Effect is not evident for cell counts (Fig. 1B), mostly because it is easy to identify and there are no look-alike species in the lake.\nThe annual cycle of C. acutum cell abundance shows a typical peak in winter, with low values from April to June and intermediate values from July till December (Fig. 2). Cell size remains constant throughout the annual cycle; hence the annual pattern of biomass is the same as that of cell abundance (Fig. 2). Biomass values from 2004-2020 were mostly below 1 g m⁻², i.e. the species contribution to total phytoplankton biomass was minor.",
+    "environmental_conditions": "Closterium acutum var. variabile tends to be more abundant at water levels higher than -212 m a.m.s.l. (Fig. 3), when the euphotic zone (zₑᵤ) is deeper than 5 m (not shown), at the full range of water temperatures, pH and chloride concentrations (Fig. 3).",
+    "further_reading": ""
+  }
+}

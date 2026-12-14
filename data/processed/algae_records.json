@@ -5864,247 +5864,6 @@
     }
   },
   {
-    "scientific_name": "Closterium acerosum Ehrenberg ex Ralfs 1848",
-    "images": [
-      "/algae-images/closterium-acerosum/thumbnail-1.jpg",
-      "/algae-images/closterium-acerosum/plate-1.jpg",
-      "/algae-images/closterium-acerosum/figure-1.png"
-    ],
-    "image_captions": [
-      "",
-      "Plate 1. Closterium acerosum. Green circular organelles along the cell are pyrenoids. Internet photo from iNaturalist website.",
-      "Fig. 1. Time series of the abundance of Closterium acerosum in Lake Kinneret, 1970-2020."
-    ],
-    "image_captions_rich": [
-      [],
-      [
-        {
-          "text": "Plate 1. ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Closterium",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "acerosum",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": ". Green circular organelles along the cell are pyrenoids. Internet photo from iNaturalist website.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Fig. 1. Time series of the abundance of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Closterium",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "acerosum",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " in Lake Kinneret, 1970-2020",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": ".",
-          "italic": true,
-          "bold": false
-        }
-      ]
-    ],
-    "sections": {
-      "phylum": "Charophyta",
-      "class": "Zygnematophyceae",
-      "order": "Desmidiales",
-      "habitat": "plankton",
-      "organization": "elongated single cells",
-      "color": "grass-green",
-      "cell_shape": "elongated spindle",
-      "cell_diameter_d": "30–50 μm",
-      "cell_length_l": "300-600 µm",
-      "genus_name_meaning": "Closterium – from Greek klosterion (small spindle)",
-      "species_name_meaning": "acerosum – from Latin acerosus (needle-shaped)",
-      "morphological_features": "Large (40 x 450 µm) solitary cells, made of symmetrical semicells, with a slightly curved (10-20° of arc) outer margin and slightly concave inner margin and tapering gradually towards hyaline cell ends with terminal vacuoles. Chloroplasts with 3-4 longitudinal ridges, each with up to 10 pyrenoids in series lined up along the central axis. Central region with nucleus is often colorless (Plate 1).",
-      "distinctive_attributes": "large, grass green elongated cells made of two symmetrical semicells.",
-      "ecology": "Closterium acerosum was recorded quite often but in small numbers (up to 3 cells mL⁻¹) during the early 1970s but after 1976 it became extremely rare and was never counted in our monitoring samples (Fig. 1). It is possible that this species was always rare, but the technician counting during 1973-1975 (Analyst 2) misidentified it."
-    },
-    "sections_rich": {
-      "phylum": [
-        {
-          "text": "Charophyta",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "class": [
-        {
-          "text": "Zygnematophyceae",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "order": [
-        {
-          "text": "Desmidiales",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "habitat": [
-        {
-          "text": "plankton",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "organization": [
-        {
-          "text": "elongated single cells",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "color": [
-        {
-          "text": "grass-green",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_shape": [
-        {
-          "text": "elongated spindle",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_diameter_d": [
-        {
-          "text": "30–50 μm",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "cell_length_l": [
-        {
-          "text": "300-600 µm",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "genus_name_meaning": [
-        {
-          "text": "Closterium – from Greek ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "klosterion",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " (small spindle)",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "species_name_meaning": [
-        {
-          "text": "acerosum – from Latin ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "acerosus",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " (needle-shaped)",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "morphological_features": [
-        {
-          "text": "Large (40 x 450 µm) solitary cells, made of symmetrical semicells, with a slightly curved (10-20° of arc) outer margin and slightly concave inner margin and tapering gradually towards hyaline cell ends with terminal vacuoles. Chloroplasts with 3-4 longitudinal ridges, each with up to 10 pyrenoids in series lined up along the central axis. Central region with nucleus is often colorless (Plate 1).",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "distinctive_attributes": [
-        {
-          "text": "large, grass green elongated cells made of two symmetrical semicells.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      "ecology": [
-        {
-          "text": "Closterium",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "acerosum",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " was recorded quite often but in small numbers (up to 3 cells mL",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "-1",
-          "italic": false,
-          "bold": false,
-          "superscript": true
-        },
-        {
-          "text": ") during the early 1970s but after 1976 it became extremely rare and was never counted in our monitoring samples (Fig. 1). It is possible that this species was always rare, but the technician counting during 1973-1975 (Analyst 2) misidentified it.",
-          "italic": false,
-          "bold": false
-        }
-      ]
-    },
-    "metadata": {
-      "source_file": "Closterium acerosum 2026-12-04.docx",
-      "record_updated": "2026-12-05"
-    }
-  },
-  {
     "scientific_name": "Closterium aciculare West & West 1904",
     "images": [
       "/algae-images/closterium-aciculare/thumbnail-1.jpg",
@@ -6119,12 +5878,12 @@
     "image_captions": [
       "",
       "Plate 1. Closterium aciculare from Lake Kinneret. Photo by Alla Alster, 2006.",
-      "Plate 2. Closterium aciculare from Lake Kinneret. Photo by Alla Alster, 2006.",
+      "Plate 2. Small aggregate of Closterium aciculare from Lake Kinneret. Photo by Alla Alster, 2006.",
       "Plate 3. A bundle of Closterium aciculare from Lake Kinneret. Photo by Alla Alster, 2006.",
       "Plate 4. Closterium aciculare infected by two fungal cells; Lake Kinneret plankton. Photo by Alla Alster, 2002.",
       "Figure 1. Time series of Closterium aciculare cell abundance, Lake Kinneret, 1970-2020.",
-      "Figure 2. The annual pattern of water column cell abundance (left) and volume per cell (right) of Closterium aciculare 1997-2020. Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively.",
-      "Figure 3. Time series of cell size of Closterium aciculare, Lake Kinneret, 2006-2020, showing a distinct step change when the analyst conducting the measurements was changed."
+      "Figure 2. Time series of cell size of Closterium aciculare, Lake Kinneret, 2006-2020, showing a distinct step change when the analyst conducting the measurements was changed.",
+      "Figure 3. The annual pattern of water column cell abundance (left) and volume per cell (right) of Closterium aciculare 2013-2020 (Analyst 6 data only). Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively."
     ],
     "image_captions_rich": [
       [],
@@ -6157,7 +5916,7 @@
       ],
       [
         {
-          "text": "Plate 2. ",
+          "text": "Plate 2. Small aggregate of ",
           "italic": false,
           "bold": false
         },
@@ -6265,34 +6024,7 @@
       ],
       [
         {
-          "text": "Figure 2. The annual pattern of water column cell abundance (left) and volume per cell (right) of ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "Closterium",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
-          "italic": false,
-          "bold": false
-        },
-        {
-          "text": "aciculare",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " 1997-2020. Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively.",
-          "italic": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Figure 3. Time series of cell size of ",
+          "text": "Figure 2. Time series of cell size of ",
           "italic": false,
           "bold": false
         },
@@ -6316,6 +6048,33 @@
           "italic": false,
           "bold": false
         }
+      ],
+      [
+        {
+          "text": "Figure 3. The annual pattern of water column cell abundance (left) and volume per cell (right) of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "aciculare",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " 2013-2020 (Analyst 6 data only). Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles - top and bottom bars, respectively.",
+          "italic": false,
+          "bold": false
+        }
       ]
     ],
     "sections": {
@@ -6332,11 +6091,11 @@
       "biovolume_equation": "double cone, V = π/3 *(D/2)²*L",
       "genus_name_meaning": "Closterium – from Greek klosterion (small spindle)",
       "species_name_meaning": "aciculare – from Latin acicula (small needle)",
-      "morphological_features": "Cells exceptionally long (200-500 µm) and narrow (3-6 µm), almost straight, tapering almost imperceptibly towards slightly incurved ends. Apices are 1.5-2.0 µm wide, subtruncate or rounded, with a distinct end vacuoles. Chloroplasts usually simple, ribbon-like and occupying middle one-third of cell, each with 6-20 pyrenoids. Walls colorless, smooth, lacking girdle bands. Limits of terminal vacuoles poorly defined, containing a few moving crystals. Zygospores never seen.",
+      "morphological_features": "Cells exceptionally long, 65 to 144 times longer than broad, very narrow and greatly elongated, almost straight for about half the length, tapering almost imperceptibly towards slightly incurved ends. Apices are 1.5-2.0 µm wide, subtruncate or rounded, with distinct end vacuoles. Chloroplasts usually simple, ribbon-like and occupying middle one to two thirds of cell, each with 6-20 pyrenoids (Plates 1, 2, 3). Walls colorless, smooth, lacking girdle bands. Limits of terminal vacuoles poorly defined, containing a few moving crystals. Zygospores were never seen.",
       "distinctive_attributes": "needle-shaped single cells, with chloroplast occupying the middle parts",
-      "ecology": "Closterium aciculare is a common component of the Kinneret plankton, it has been present since the onset of monitoring in 1970 (Fig. 1). It is more abundant from May to September (highest monthly medians in Fig. 2), although occasional extreme high abundances were recorded in October-November (Fig 2). Nevertheless, its biomass contribution is small, usually <10 g m⁻² and always <30 g m⁻² with a single exception of 65 g m⁻² in December 1998 (biomass data are not shown), the time of peak abundance (Fig.1). The annual cycle of its cell size is like that of other Kinneret phytoplankton species (Zohary et al. 2017), with largest cell sizes in winter, smallest in summer (Fig. 2). Occasionally the cells are infested by chytrid fungi (Plate 4). When abundant, C. aciculare clogs nets.\nTime series of cell size of Closterium aciculare, Lake Kinneret, 2006-2020 (Fig. 3), showed a distinct step change when the analyst conducting the measurements was changed at the end of 2012. Cell size was sensitive to cell diameter, measured at the cell center electronically (but not automatically) using PlanktoMetrix. This example demonstrates how the human eye factor is crucial for microscope-based algal biomass estimates.\nIn the taxonomic literature, the species is considered cosmopolitan, occasionally important component of the phytoplankton of alkaline, moderately nutrient-rich lakes.",
+      "ecology": "Closterium aciculare is a common component of the Kinneret plankton, it has been present since the onset of monitoring in 1970, being most abundant from 1998 till 2009 (Fig. 1). Nevertheless, its biomass contribution is small, usually <10 g m⁻² and always <30 g m⁻² with a single exception of 65 g m⁻² in December 1998 (biomass data are not shown), the time of its highest-ever abundance, 625 cells mL⁻¹ (Fig.1).\nThe time series Closterium aciculare mean cell size in Lake Kinneret, 2006-2020 (Fig. 2), showed a distinct step change when the analyst conducting the measurements was changed at the end of 2012. Cell size was sensitive to cell diameter, measured at the cell center electronically (but not automatically) using PlanktoMetrix (Zohary et al. 2016). This example demonstrates how the human eye factor is crucial for microscope-based algal biomass estimates.\nIn recent years C. aciculare is more abundant from April to June and least abundant from August to October (Fig. 3). The annual cycle of its cell size is like that of many other Kinneret phytoplankton species (Zohary et al. 2017), with largest cell sizes in winter, smallest in summer (Fig. 3). Occasionally the cells are infested by chytrid fungi (Plate 4). When exceptionally abundant, C. aciculare clogs nets.\nIn the taxonomic literature, the species is considered cosmopolitan, occasionally important component of the phytoplankton of alkaline, moderately nutrient-rich lakes.",
       "environmental_conditions": "Closterium aciculare abundance was independent of water level and water temperature. It was present when zₑᵤ >5 m and Secchi depth >2 m; at the full range of chloride, pH, TDP; when nitrate and ammonia were low; at Ca <50 mg L⁻¹ (not shown).",
-      "further_reading": "Zohary T, Fishbein T, Shlichter M, Naselli-Flores L. (2017). Larger cell or colony size in winter, smaller in summer – a pattern shared by many species of Lake Kinneret phytoplankton. Inland Waters 7(2): 200-209."
+      "further_reading": "Zohary T, Fishbein T, Shlichter M, Naselli-Flores L. (2017). Larger cell or colony size in winter, smaller in summer – a pattern shared by many species of Lake Kinneret phytoplankton. Inland Waters 7(2): 200-209.\nZohary T, Shneor M, Hambright KD. (2016). PlanktoMetrix – a computerized system to support microscope counts and measurements of plankton. Inland Waters 6(2): 131-135."
     },
     "sections_rich": {
       "phylum": [
@@ -6485,7 +6244,7 @@
       ],
       "morphological_features": [
         {
-          "text": "Cells exceptionally long (200-500 µm) and narrow (3-6 µm), almost straight, tapering almost imperceptibly towards slightly incurved ends. Apices are 1.5-2.0 µm wide, subtruncate or rounded, with a distinct end vacuoles. Chloroplasts usually simple, ribbon-like and occupying middle one-third of cell, each with 6-20 pyrenoids. Walls colorless, smooth, lacking girdle bands. Limits of terminal vacuoles poorly defined, containing a few moving crystals. Zygospores never seen.",
+          "text": "Cells exceptionally long, 65 to 144 times longer than broad, very narrow and greatly elongated, almost straight for about half the length, tapering almost imperceptibly towards slightly incurved ends. Apices are 1.5-2.0 µm wide, subtruncate or rounded, with distinct end vacuoles. Chloroplasts usually simple, ribbon-like and occupying middle one to two thirds of cell, each with 6-20 pyrenoids (Plates 1, 2, 3). Walls colorless, smooth, lacking girdle bands. Limits of terminal vacuoles poorly defined, containing a few moving crystals. Zygospores were never seen.",
           "italic": false,
           "bold": false
         }
@@ -6514,7 +6273,7 @@
           "bold": false
         },
         {
-          "text": " is a common component of the Kinneret plankton, it has been present since the onset of monitoring in 1970 (Fig. 1). It is more abundant from May to September (highest monthly medians in Fig. 2), although occasional extreme high abundances were recorded in October-November (Fig 2). Nevertheless, its biomass contribution is small, usually <10 g m",
+          "text": " is a common component of the Kinneret plankton, it has been present since the onset of monitoring in 1970, being most abundant from 1998 till 2009 (Fig. 1). Nevertheless, its biomass contribution is small, usually <10 g m",
           "italic": false,
           "bold": false
         },
@@ -6547,27 +6306,18 @@
           "superscript": true
         },
         {
-          "text": " in December 1998 (biomass data are not shown), the time of peak abundance (Fig.1). The annual cycle of its cell size is like that of other Kinneret phytoplankton species (Zohary et al. 2017), with largest cell sizes in winter, smallest in summer (Fig. 2). Occasionally the cells are infested by chytrid fungi (Plate 4). When abundant, ",
+          "text": " in December 1998 (biomass data are not shown), the time of its highest-ever abundance, 625 cells mL",
           "italic": false,
           "bold": false
         },
         {
-          "text": "C.",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " ",
+          "text": "-1",
           "italic": false,
-          "bold": false
+          "bold": false,
+          "superscript": true
         },
         {
-          "text": "aciculare",
-          "italic": true,
-          "bold": false
-        },
-        {
-          "text": " clogs nets.\nTime series of cell size of ",
+          "text": " (Fig.1).\nThe time series ",
           "italic": false,
           "bold": false
         },
@@ -6587,7 +6337,47 @@
           "bold": false
         },
         {
-          "text": ", Lake Kinneret, 2006-2020 (Fig. 3), showed a distinct step change when the analyst conducting the measurements was changed at the end of 2012. Cell size was sensitive to cell diameter, measured at the cell center electronically (but not automatically) using PlanktoMetrix. This example demonstrates how the human eye factor is crucial for microscope-based algal biomass estimates.\nIn the taxonomic literature, the species is considered cosmopolitan, occasionally important component of the phytoplankton of alkaline, moderately nutrient-rich lakes.",
+          "text": " mean cell size in Lake Kinneret, 2006-2020 (Fig. 2), showed a distinct step change when the analyst conducting the measurements was changed at the end of 2012. Cell size was sensitive to cell diameter, measured at the cell center electronically (but not automatically) using PlanktoMetrix (Zohary et al. 2016). This example demonstrates how the human eye factor is crucial for microscope-based algal biomass estimates.\nIn recent years ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "C.",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "aciculare",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " is more abundant from April to June and least abundant from August to October (Fig. 3). The annual cycle of its cell size is like that of many other Kinneret phytoplankton species (Zohary et al. 2017), with largest cell sizes in winter, smallest in summer (Fig. 3). Occasionally the cells are infested by chytrid fungi (Plate 4). When exceptionally abundant, ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "C.",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "aciculare",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " clogs nets.\nIn the taxonomic literature, the species is considered cosmopolitan, occasionally important component of the phytoplankton of alkaline, moderately nutrient-rich lakes.",
           "italic": false,
           "bold": false
         }
@@ -6668,15 +6458,661 @@
           "bold": false
         },
         {
-          "text": " 7(2): 200-209.",
+          "text": " 7(2): 200-209.\nZohary T, Shneor M, Hambright KD. (2016). PlanktoMetrix – a computerized system to support microscope counts and measurements of plankton. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Inland",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Waters",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " 6(2): 131-135.",
           "italic": false,
           "bold": false
         }
       ]
     },
     "metadata": {
-      "source_file": "Closterium aciculare 2026-12-10.docx",
-      "record_updated": "2026-12-09"
+      "source_file": "Closterium aciculare 2026-12-14.docx",
+      "record_updated": "2026-12-14"
+    }
+  },
+  {
+    "scientific_name": "Closterium acutum var. variabile (Lemmermann) Willi Krieger 1935",
+    "images": [
+      "/algae-images/closterium-acutum-var-variabile/thumbnail-1.jpg",
+      "/algae-images/closterium-acutum-var-variabile/plate-1.jpg",
+      "/algae-images/closterium-acutum-var-variabile/plate-2.jpg",
+      "/algae-images/closterium-acutum-var-variabile/figure-1.png",
+      "/algae-images/closterium-acutum-var-variabile/figure-2.png",
+      "/algae-images/closterium-acutum-var-variabile/figure-3.png"
+    ],
+    "image_captions": [
+      "",
+      "Plate 1. New moon shaped Closterium acutum var. variabile from Lake Kinneret. Photo by Alla Alster, 2006. The two semicells are mirror image of each other. The nucleus is in the colorless cell center, the green chloroplasts extend from beyond the nucleus towards the cell ends, filling about half the cell. A series of pyrenoids is located along the chloroplasts.",
+      "Plate 2. Two sigmoid cells Closterium acutum var. variabile from Lake Kinneret surrounded by several cells of the much longer C. aciculare. Photo by Alla Alster, 2006.",
+      "Figure 1. Time series of Closterium acutum var. variabile mean epilimnion abundance (cells mL⁻¹), Lake Kinneret. (A) 1970-2020, full Y-scale. (B) Same data for 1983-2020, but with reduced Y-scale, to show details of most values (<1000 cells mL⁻¹). Red vertical lines indicate change of Analyst. This is an example of a species for which the Analyst Effect is not evident for cell counts.",
+      "Figure 2. The annual pattern of water column cell abundance (left), mean cell size (middle) and depth-integrated biomass (right) of Closterium acutum var. variabile, 2004-2020. Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles – top and bottom bars, respectively.",
+      "Figure 3. Closterium acutum abundance (cells mL⁻¹) vs. environmental parameters recorded at the site and time of sampling. For chloride and pH the Y-scale is limited to 600 cells mL⁻¹ to show details of the many lower values."
+    ],
+    "image_captions_rich": [
+      [],
+      [
+        {
+          "text": "Plate 1. New moon shaped ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " var. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "variabile",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " from Lake Kinneret. Photo by Alla Alster, 2006. The two semicells are mirror image of each other. The nucleus is in the colorless cell center, the green chloroplasts extend from beyond the nucleus towards the cell ends, filling about half the cell. A series of pyrenoids is located along the chloroplasts.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 2. Two sigmoid cells ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " var. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "variabile",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " from Lake Kinneret surrounded by several cells of the much longer ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "C.",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "aciculare",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ". Photo by Alla Alster, 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 1. Time series of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " var. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "variabile",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " mean epilimnion abundance (cells mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": "), Lake Kinneret. (A) 1970-2020, full Y-scale. (B) Same data for 1983-2020, but with reduced Y-scale, to show details of most values (<1000 cells mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": "). Red vertical lines indicate change of Analyst. This is an example of a species for which the Analyst Effect is not evident for cell counts.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 2. The annual pattern of water column cell abundance (left), mean cell size (middle) and depth-integrated biomass (right) of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " var. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "variabile",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ", 2004-2020. Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th and 10th percentiles – top and bottom bars, respectively.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 3. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " abundance (cells mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ") vs. environmental parameters recorded at the site and time of sampling. For chloride and pH the Y-scale is limited to 600 cells mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " to show details of the many lower values.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    ],
+    "sections": {
+      "phylum": "Charophyta",
+      "class": "Zygnematophyceae",
+      "order": "Desmidiales",
+      "habitat": "plankton",
+      "organization": "single cells",
+      "color": "green",
+      "cell_shape": "new moon",
+      "cell_diameter_d": "2 – 5.8 μm, median: 3.6 μm (N=2100)",
+      "cell_length_l": "53-99 µm, median: 78 μm (N=300)",
+      "biovolume_per_cell": "100-700 μm³, median: 270 μm³ (N=300)",
+      "biovolume_equation": "double cone, V = π/3 *(D/2)²*L, or our regression based on multiple measurements of D and L over several years: V=18.236*D².⁰⁷³⁶",
+      "genus_name_meaning": "Closterium – from Greek klosterion (small spindle)",
+      "species_name_meaning": "acutum – from Latin acutus (sharp, pointed, acute), referring to the pointed tips. The variety name ‘variabile’ refers to its highly variable shape.",
+      "morphological_features": "Only the curved variety, var. variabile, of the species Closterium acutum is found in the Kinneret plankton. Cells 10-36 times longer than wide, mostly strongly curved, nearly semicircular (Plate 1) but the curvature is irregular, sometimes one semicell is curved, the other nearly straight, sigmoid forms are common (Plate 2). Cells are considerably shorter than those of C. aciculare (Plate 2).",
+      "distinctive_attributes": "narrow new moon shaped single cells, with 2 chloroplasts occupying only the middle parts",
+      "ecology": "Closterium acutum was first recorded in 1970/71, then not recorded until 1986. Since 1987 it has been recorded consistently, with highest cell concentrations during the 1990s, peaking at ~6000 cells/mL in April 1996 (Fig. 1A). But typically, its abundance is much lower, rarely exceeding 300 cells/mL (Fig. 1B). Closterium acutum is an example of a species for which the Analyst Effect is not evident for cell counts (Fig. 1B), mostly because it is easy to identify and there are no look-alike species in the lake.\nThe annual cycle of C. acutum cell abundance shows a typical peak in winter, with low values from April to June and intermediate values from July till December (Fig. 2). Cell size remains constant throughout the annual cycle; hence the annual pattern of biomass is the same as that of cell abundance (Fig. 2). Biomass values from 2004-2020 were mostly below 1 g m⁻², i.e. the species contribution to total phytoplankton biomass was minor.",
+      "environmental_conditions": "Closterium acutum var. variabile tends to be more abundant at water levels higher than -212 m a.m.s.l. (Fig. 3), when the euphotic zone (zₑᵤ) is deeper than 5 m (not shown), at the full range of water temperatures, pH and chloride concentrations (Fig. 3)."
+    },
+    "sections_rich": {
+      "phylum": [
+        {
+          "text": "Charophyta",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "class": [
+        {
+          "text": "Zygnematophyceae",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "order": [
+        {
+          "text": "Desmidiales",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "habitat": [
+        {
+          "text": "plankton",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "organization": [
+        {
+          "text": "single cells",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "color": [
+        {
+          "text": "green",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_shape": [
+        {
+          "text": "new moon",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_diameter_d": [
+        {
+          "text": "2 – 5.8 μm, median: 3.6 μm (N=2100)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_length_l": [
+        {
+          "text": "53-99 µm, median: 78 μm (N=300)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_per_cell": [
+        {
+          "text": "100-700 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", median: 270 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " (N=300)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_equation": [
+        {
+          "text": "double cone, V = π/3 *(D/2)",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "2",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": "*L, or our regression based on multiple measurements of D and L over several years: V=18.236*D",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "2.0736",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        }
+      ],
+      "genus_name_meaning": [
+        {
+          "text": "Closterium – from Greek ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "klosterion",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " (small spindle)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "species_name_meaning": [
+        {
+          "text": "acutum – from Latin ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " (sharp, pointed, acute), referring to the pointed tips. The variety name ‘variabile’ refers to its highly variable shape.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "morphological_features": [
+        {
+          "text": "Only the curved variety, var. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "variabile",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ", of the species ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " is found in the Kinneret plankton. Cells 10-36 times longer than wide, mostly strongly curved, nearly semicircular (Plate 1) but the curvature is irregular, sometimes one semicell is curved, the other nearly straight, sigmoid forms are common (Plate 2). Cells are considerably shorter than those of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "C.",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "aciculare",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " (Plate 2).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "distinctive_attributes": [
+        {
+          "text": "narrow new moon shaped single cells, with 2 chloroplasts occupying only the middle parts",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "ecology": [
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " was first recorded in 1970/71, then not recorded until 1986. Since 1987 it has been recorded consistently, with highest cell concentrations during the 1990s, peaking at ~6000 cells/mL in April 1996 (Fig. 1A). But typically, its abundance is much lower, rarely exceeding 300 cells/mL (Fig. 1B). ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " is an example of a species for which the Analyst Effect is not evident for cell counts (Fig. 1B), mostly because it is easy to identify and there are no look-alike species in the lake.\nThe annual cycle of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "C.",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " cell abundance shows a typical peak in winter, with low values from April to June and intermediate values from July till December (Fig. 2). Cell size remains constant throughout the annual cycle; hence the annual pattern of biomass is the same as that of cell abundance (Fig. 2). Biomass values from 2004-2020 were mostly below 1 g m",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-2",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", i.e. the species contribution to total phytoplankton biomass was minor.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "environmental_conditions": [
+        {
+          "text": "Closterium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "acutum",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " var",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "variabile",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " tends to be more abundant at water levels higher than -212 m a.m.s.l. (Fig. 3), when the euphotic zone (z",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "eu",
+          "italic": false,
+          "bold": false,
+          "subscript": true
+        },
+        {
+          "text": ") is deeper than 5 m (not shown), at the full range of water temperatures, pH and chloride concentrations (Fig. 3).",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    },
+    "metadata": {
+      "source_file": "Closterium acutum 2026-12-14.docx",
+      "record_updated": "2026-12-14"
     }
   },
   {
