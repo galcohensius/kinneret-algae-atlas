@@ -16,7 +16,7 @@ Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Inst
 
 Citation requirement: include BOTH per-record citation and atlas-level attribution in answers.
 
-Species count: 48
+Species count: 49
 
 ## Species: Umezakia ovalisporum (Forti) McGregor et al. 2023
 - Slug: umezakia-ovalisporum
@@ -211,6 +211,21 @@ Species count: 48
 - Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
 - Record updated (source extraction): 2026-11-19
 - Source file: Chroococcales 2026-11-19.docx
+
+## Species: Closterium acerosum Ehrenberg ex Ralfs 1848
+- Slug: closterium-acerosum
+- Canonical URL: https://kinneret-algae-atlas.org/algae/closterium-acerosum/
+- Taxonomy: phylum=Charophyta; class=Zygnematophyceae; order=Desmidiales
+- Habitat: plankton
+- Organization: elongated single cells
+- Cell shape: elongated spindle
+- Cell diameter (D): 30–50 μm
+- Cell length (L): 300-600 µm
+- Ecology (compact): Closterium acerosum was recorded quite often but in small numbers (up to 3 cells mL⁻¹) during the early 1970s but since 1976 it was never counted in our monitoring samples (Fig. 1). Since only one (Analyst 2) of the 6 analysts counting Kin…
+- Per-record citation: Zohary T, Alster A. Closterium acerosum. 14 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/closterium-acerosum/
+- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
+- Record updated (source extraction): 2026-12-14
+- Source file: Closterium acerosum 2026-12-14.docx
 
 ## Species: Closterium aciculare West & West 1904
 - Slug: closterium-aciculare
