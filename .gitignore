@@ -16,3 +16,6 @@ next-env.d.ts
 
 # Talk decks built from the atlas; edited outside git
 docs/atlas-presentation/
+
+# Photo-permission emails from Tamar; they hold private addresses, so local only
+data/permissions/
