@@ -10,6 +10,7 @@ import CiteThisRecordBlock from "../components/CiteThisRecordBlock";
 import { RichText } from "../components/RichText";
 import StudyAreaBlock from "../components/StudyAreaBlock";
 import StudyAreaMapFigure from "../components/StudyAreaMapFigure";
+import { citationToScholarSearchUrl } from "../../lib/further-reading";
 import { absoluteUrl, DATASET_ID, socialPreviewMetadata } from "../../lib/site";
 
 export const metadata: Metadata = {
@@ -154,7 +155,19 @@ export default async function AboutPage() {
             </h2>
             <ul className="further-reading-list">
               {about.sections.references.map((ref, i) => (
-                <li key={`ref-${i}`}>{ref}</li>
+                <li key={`ref-${i}`}>
+                  {ref.href ? (
+                    <a href={ref.href}>{ref.text}</a>
+                  ) : (
+                    <a
+                      href={citationToScholarSearchUrl(ref.text)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {ref.text}
+                    </a>
+                  )}
+                </li>
               ))}
             </ul>
           </section>

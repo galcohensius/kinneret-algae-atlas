@@ -69,6 +69,15 @@ def _link_citations(segments: list[dict], links: dict[str, str]) -> list[dict]:
     return segments
 
 
+def _reference_link(reference: str, links: dict[str, str]) -> str | None:
+    """Match a reference to an in-text citation ("Sukenik et al. 2014") by first author and year."""
+    for cited, href in links.items():
+        author, _, year = cited.partition(" et al. ")
+        if reference.startswith(f"{author} ") and f". {year}." in reference:
+            return href
+    return None
+
+
 def parse_about_docx(docx_path: Path, citation_links: dict[str, str]) -> dict:
     """citation_links maps a citation as written in the text to the URL it links to."""
     doc = Document(str(docx_path))
@@ -129,7 +138,11 @@ def parse_about_docx(docx_path: Path, citation_links: dict[str, str]) -> dict:
         if current_section == "information" and _is_all_bold(para):
             sections["information"].append({"heading": text})
         elif current_section == "references":
-            sections["references"].append(text)
+            reference = {"text": text}
+            href = _reference_link(text, citation_links)
+            if href:
+                reference["href"] = href
+            sections["references"].append(reference)
         elif current_section in sections:
             sections[current_section].append(
                 _link_citations(paragraph_rich_segments(para), citation_links)

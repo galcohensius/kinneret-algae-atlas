@@ -374,9 +374,16 @@
       ]
     ],
     "references": [
-      "Sukenik A, Zohary T, Markel D. 2014. The monitoring program. Chap. 32 In: Zohary T, Sukenik A, Berman T, Nishri A. [eds] Lake Kinneret: Ecology and Management, pp. 561-575. Springer, Heidelberg.",
-      "Zohary T. 2004. Changes to the phytoplankton assemblage of Lake Kinneret after decades of a predictable, repetitive pattern. Freshwater Biology 49: 1355-1371.",
-      "Zohary T, Shneor M, Hambright KD. 2016. PlanktoMetrix – a computerized system to support microscope counts and measurements of plankton. Inland Waters 6: 131-135."
+      {
+        "text": "Sukenik A, Zohary T, Markel D. 2014. The monitoring program. Chap. 32 In: Zohary T, Sukenik A, Berman T, Nishri A. [eds] Lake Kinneret: Ecology and Management, pp. 561-575. Springer, Heidelberg.",
+        "href": "/supplement-files/sukenik-et-al-2014-the-monitoring-program.pdf"
+      },
+      {
+        "text": "Zohary T. 2004. Changes to the phytoplankton assemblage of Lake Kinneret after decades of a predictable, repetitive pattern. Freshwater Biology 49: 1355-1371."
+      },
+      {
+        "text": "Zohary T, Shneor M, Hambright KD. 2016. PlanktoMetrix – a computerized system to support microscope counts and measurements of plankton. Inland Waters 6: 131-135."
+      }
     ]
   },
   "collaborators": [

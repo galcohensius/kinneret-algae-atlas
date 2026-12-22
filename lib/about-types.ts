@@ -17,7 +17,8 @@ export type AboutData = {
     study_area: RichSegment[][];
     our_vision: RichSegment[][];
     information: AboutBlock[];
-    references: string[];
+    /** href is set when the atlas hosts the reference as a supplement file. */
+    references: { text: string; href?: string }[];
   };
   collaborators: AboutCollaborator[];
   metadata?: Record<string, unknown>;
