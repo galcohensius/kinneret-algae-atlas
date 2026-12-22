@@ -38,7 +38,12 @@ const SMALL_NON_FLAGELLATED_SLUGS = new Set([
   "stephanocyclus-meneghinianus",
 ]);
 
-const COMPLEX_IRREGULAR_SLUGS = new Set(["closterium-acerosum", "closterium-acutum-var-variabile", "euastrum-sp"]);
+const COMPLEX_IRREGULAR_SLUGS = new Set([
+  "closterium-acerosum",
+  "closterium-acutum-var-variabile",
+  "euastrum-sp",
+  "spondylosium-sp",
+]);
 
 /** Single cells that Dr. Zohary groups with the filaments: thin and long, a filament to the untrained eye. */
 const FILAMENT_LIKE_SLUGS = new Set(["closterium-aciculare"]);

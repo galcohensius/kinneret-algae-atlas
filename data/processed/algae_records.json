@@ -27518,5 +27518,541 @@
       "source_file": "Peridinium gatunense 2026-11-26.docx",
       "record_updated": "2026-11-26"
     }
+  },
+  {
+    "scientific_name": "Spondylosium sp. Brebisson ex Kützing 1849",
+    "images": [
+      "/algae-images/spondylosium-sp/thumbnail-1.jpg",
+      "/algae-images/spondylosium-sp/plate-1.jpg",
+      "/algae-images/spondylosium-sp/plate-2.jpg",
+      "/algae-images/spondylosium-sp/plate-3.jpg",
+      "/algae-images/spondylosium-sp/plate-4.jpg",
+      "/algae-images/spondylosium-sp/plate-5.jpg",
+      "/algae-images/spondylosium-sp/figure-1.png",
+      "/algae-images/spondylosium-sp/figure-2.png",
+      "/algae-images/spondylosium-sp/figure-3.png"
+    ],
+    "image_captions": [
+      "",
+      "Plate 1. Spondylosium sp. from Lake Kinneret. A 2-cell chain, each made of two mirror-image semicells. Hairy extensions visible extending from outer margin of peripheral semicells. Photo by Alla Alster, 2006.",
+      "Plate 2. A single cell of Spondylosium sp. made of two mirror-image semicells as typical for members of the Desmidiales. Note also the delicate threads extending beyond the cell. Lake Kinneret. Photo by Alla Alster, 2006.",
+      "Plate 3. Spondylosium sp. observed from above, showing triangular shape of cross-section with rounded angles (=triradiate shape). Lake Kinneret. Photo by Alla Alster, 2026.",
+      "Plate 4. Spondylosium sp. cell from Lake Kinneret dyed with Toluidine Blue that stains polysaccharides, showing “threads” extending from the cell in all directions. Photo by Alla Alster, 2006.",
+      "Plate 5. Spondylosium sp. from Lake Kinneret during cell division. As typical for asexual reproduction in desmids, each semicell creates a new semicell. Photo by Alla Alster, 2006.",
+      "Figure 1. Time series of Spondylosium sp. cell abundance (top panel), cell size (middle panel) and number of cells per chain (bottom panel), Lake Kinneret, 2013-2020.",
+      "Figure 2. The annual pattern of cell abundance, cell size and number of cells per filament of Spondylosium sp., Lake Kinneret, 2013-2020 (no data exist for January).",
+      "Figure 3. Spondylosium sp. abundance (cells mL⁻¹) vs. environmental parameters recorded at the site and time of sampling."
+    ],
+    "image_captions_rich": [
+      [],
+      [
+        {
+          "text": "Plate 1. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. from Lake Kinneret. A 2-cell chain, each made of two mirror-image semicells. Hairy extensions visible extending from outer margin of peripheral semicells. Photo by Alla Alster, 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 2. A single cell of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. made of two mirror-image semicells as typical for members of the Desmidiales. Note also the delicate threads extending beyond the cell. Lake Kinneret. Photo by Alla Alster, 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 3. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. observed from above, showing triangular shape of cross-section with rounded angles (=triradiate shape). Lake Kinneret. Photo by Alla Alster, 2026.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 4. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. cell from Lake Kinneret dyed with Toluidine Blue that stains polysaccharides, showing “threads” extending from the cell in all directions. Photo by Alla Alster, 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 5. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. from Lake Kinneret during cell division. As typical for asexual reproduction in desmids, each semicell creates a new semicell. Photo by Alla Alster, 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 1. Time series of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. cell abundance (top panel), cell size (middle panel) and number of cells per chain (bottom panel), Lake Kinneret, 2013-2020.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 2. The annual pattern of cell abundance, cell size and number of cells per filament of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp., Lake Kinneret, 2013-2020 (no data exist for January).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 3. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. abundance (cells mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ") vs. environmental parameters recorded at the site and time of sampling.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    ],
+    "sections": {
+      "phylum": "Charophyta",
+      "class": "Zygnematophyceae",
+      "order": "Desmidiales",
+      "habitat": "plankton",
+      "organization": "chains (pseudo-filaments)",
+      "color": "green",
+      "cell_shape": "double elipse",
+      "colony_shape": "necklace-like",
+      "cell_diameter_d": "8 – 16 μm, median: 11 μm (N=46)",
+      "cell_length_l": "24 – 58 µm, median: 34 μm (N=46)",
+      "biovolume_per_cell": "1000-4000 μm³, median: 2100 μm³ (N=46)",
+      "biovolume_equation": "double prolate spheroid, V = 2*π *(D/2)²*L’, where measured L’ is length of one semicell (= half-cell length)",
+      "cells_per_colony": "usually 1-2, up to 4+",
+      "genus_name_meaning": "Spondylosium – from Greek spondylos, meaning vertebra or joint. It probably refers to the articulated, chain-like appearance of the cells in the filament.",
+      "morphological_features": "Cells approximately ellipsoidal when viewed from the side, deeply constricted in the middle (isthmus) where semicell walls overlap (Plates 1, 2), triangular shape when seen from above, with broadly rounded angles (Plate 3). Nucleus in isthmus. Usually, single cells or chains of only two cells are found in the Kinneret plankton, but occasionally longer chains of 4+ cells were observed (e.g. in February 2017, Fig. 1). The chains are considered “pseudofilaments” because adjacent cells do not share a common cell wall, each has its own. The longer filaments and the triradiate shape in top view support identifying the genus as Spondylosium rather than Cosmarium.\nDuring asexual cell division, each semicell creates a new semicell (Plate 4). The two cells remain attached or break apart, depending on turbulence. We have never seen sexual reproduction with zygospore formation.\nWe are not certain about our morphological identification of this desmid to species level and call it Spondylosium sp. Komarovsky (1959) reported the presence of Spondylosium moniliformis in Lake Kinneret during 1948/9. But the Spondylosium sp. we find currently in Kinneret water does not quite fit the original description of S. moniliforme Lundell 1981 and that of Fadul-Souza et al. (2026). We plan to apply molecular taxonomic tools (18S and rbcL sequences on a lab culture isolated from Kinneret) and hope to reach a conclusive species identification.",
+      "distinctive_attributes": "the only chain-forming desmid in Lake Kinneret, but long chains (of 4+ cells) are rare. Often end cells with hairy extensions.",
+      "ecology": "Spondylosium sp. first appeared in the plankton of Lake Kinneret around 2006, although it was initially counted as Cosmarium sp; only after seeing 4-celled chains we started counting it in 2013 as Spondylosium (Fig. 1 top panel). From the onset of monitoring in 1969 until 2006 it was never recorded, hence it is one of the newer species in the plankton of Lake Kinneret.\nAbundance of this species reached a maximum of 170 cells mL⁻¹ (Fig. 1), contributing to total phytoplankton biomass up to 4 g wet weight m⁻², a minute contribution (not shown). This alga is present in the plankton throughout the summer-fall but is rare to non-existent in winter, the time its cells size is largest (Fig. 2). The number of cells in a chain is usually 1-2 but in February 2017 chains of 4 or more cells were seen (Fig. 2).",
+      "environmental_conditions": "Spondylosium sp. higher abundances were associated with higher water temperatures, lower water levels and higher ambient chloride concentrations, at Secchi depth between 2 – 4 m and dissolved oxygen (DO) levels > 6 mg L⁻¹ (Fig. 3).",
+      "further_reading": "Fadul-Souza B, do Nascimento Moura CW, Ramos GJ. 2026, Pseudofilamentous desmids (Zygnematophyceae, Desmidiaceae) from Atlantic Forest ponds from southern Bahia, Brazil. Brazilian Journal of Botany. 49(1): 42.\nKomarovsky B. 1959. The plankton of Lake Tiberias. Sea Fisheries Research Station Haifa Bul. 25: 1-94."
+    },
+    "sections_rich": {
+      "phylum": [
+        {
+          "text": "Charophyta",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "class": [
+        {
+          "text": "Zygnematophyceae",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "order": [
+        {
+          "text": "Desmidiales",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "habitat": [
+        {
+          "text": "plankton",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "organization": [
+        {
+          "text": "chains (pseudo-filaments)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "color": [
+        {
+          "text": "green",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_shape": [
+        {
+          "text": "double elipse",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "colony_shape": [
+        {
+          "text": "necklace-like",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_diameter_d": [
+        {
+          "text": "8 – 16 μm, median: 11 μm (N=46)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_length_l": [
+        {
+          "text": "24 – 58 µm, median: 34 μm (N=46)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_per_cell": [
+        {
+          "text": "1000-4000 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", median: 2100 μm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " (N=46)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_equation": [
+        {
+          "text": "double prolate spheroid, V = 2*π *(D/2)",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "2",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": "*L’, where measured L’ is length of one semicell (= half-cell length)",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cells_per_colony": [
+        {
+          "text": "usually 1-2, up to 4+",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "genus_name_meaning": [
+        {
+          "text": "Spondylosium – from Greek ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "spondylos",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ", meaning vertebra or joint. It probably refers to the articulated, chain-like appearance of the cells in the filament.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "morphological_features": [
+        {
+          "text": "Cells approximately ellipsoidal when viewed from the side, deeply constricted in the middle (isthmus) where semicell walls overlap (Plates 1, 2), triangular shape when seen from above, with broadly rounded angles (Plate 3). Nucleus in isthmus. Usually, single cells or chains of only two cells are found in the Kinneret plankton, but occasionally longer chains of 4+ cells were observed (e.g. in February 2017, Fig. 1). The chains are considered “pseudofilaments” because adjacent cells do not share a common cell wall, each has its own. The longer filaments and the triradiate shape in top view support identifying the genus as ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " rather than ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Cosmarium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ".\nDuring asexual cell division, each semicell creates a new semicell (Plate 4). The two cells remain attached or break apart, depending on turbulence. We have never seen sexual reproduction with zygospore formation.\nWe are not certain about our morphological identification of this desmid to species level and call it ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. Komarovsky (1959) reported the presence of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "moniliformis",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " in Lake Kinneret during 1948/9. But the ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. we find currently in Kinneret water does not quite fit the original description of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "S.",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "moniliforme",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " Lundell 1981 and that of Fadul-Souza et al. (2026). We plan to apply molecular taxonomic tools (18S and ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "rbcL",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sequences on a lab culture isolated from Kinneret) and hope to reach a conclusive species identification.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "distinctive_attributes": [
+        {
+          "text": "the only chain-forming desmid in Lake Kinneret, but long chains (of 4+ cells) are rare. Often end cells with hairy extensions.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "ecology": [
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. first appeared in the plankton of Lake Kinneret around 2006, although it was initially counted as ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Cosmarium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp; only after seeing 4-celled chains we started counting it in 2013 as ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " (Fig. 1 top panel). From the onset of monitoring in 1969 until 2006 it was never recorded, hence it is one of the newer species in the plankton of Lake Kinneret.\nAbundance of this species reached a maximum of 170 cells mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " (Fig. 1), contributing to total phytoplankton biomass up to 4 g wet weight m",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-2",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", a minute contribution (not shown). This alga is present in the plankton throughout the summer-fall but is rare to non-existent in winter, the time its cells size is largest (Fig. 2). The number of cells in a chain is usually 1-2 but in February 2017 chains of 4 or more cells were seen (Fig. 2).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "environmental_conditions": [
+        {
+          "text": "Spondylosium",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " sp. higher abundances were associated with higher water temperatures, lower water levels and higher ambient chloride concentrations, at Secchi depth between 2 – 4 m and dissolved oxygen (DO) levels > 6 mg L",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " (Fig. 3)",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "italic": true,
+          "bold": false
+        }
+      ],
+      "further_reading": [
+        {
+          "text": "Fadul-Souza B, do Nascimento Moura CW, Ramos GJ. 2026, Pseudofilamentous desmids (Zygnematophyceae, Desmidiaceae) from Atlantic Forest ponds from southern Bahia, Brazil. Brazilian Journal of Botany. 49(1): 42.\nKomarovsky B. 1959. The plankton of Lake Tiberias. Sea Fisheries Research Station Haifa Bul. 25: 1-94.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    },
+    "metadata": {
+      "source_file": "Spondylosium.docx",
+      "record_updated": "2026-12-21"
+    }
   }
 ]

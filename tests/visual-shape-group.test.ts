@@ -43,7 +43,7 @@ describe("visual-shape-group", () => {
       expect(classifyVisualShapeGroup(bySlug.get(slug)!), slug).toBe("small_non_flagellated");
     }
     expect(classifyVisualShapeGroup(bySlug.get("closterium-aciculare")!)).toBe("filamentous");
-    for (const slug of ["closterium-acerosum", "closterium-acutum-var-variabile", "euastrum-sp"]) {
+    for (const slug of ["closterium-acerosum", "closterium-acutum-var-variabile", "euastrum-sp", "spondylosium-sp"]) {
       expect(classifyVisualShapeGroup(bySlug.get(slug)!), slug).toBe("complex_irregular");
     }
   });

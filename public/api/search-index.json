@@ -1,5 +1,5 @@
 {
-  "count": 49,
+  "count": 50,
   "entries": [
     {
       "slug": "aulacoseira-granulata",
@@ -32,6 +32,10 @@
     {
       "slug": "mougeotia",
       "searchHaystack": "mougeotia agardh 1824 mougeotia agardh 1824 debarya wittrock 1872 charophyta charophytes"
+    },
+    {
+      "slug": "spondylosium-sp",
+      "searchHaystack": "spondylosium sp. brebisson ex kützing 1849 spondylosium sp. brebisson ex kützing 1849 charophyta charophytes"
     },
     {
       "slug": "chlamydomonas-sp",
