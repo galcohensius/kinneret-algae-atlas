@@ -87,7 +87,7 @@ Species count: 51
 - Per-record citation: Zohary T, Alster A. Botryococcus braunii. 29 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/botryococcus-braunii/
 - Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
 - Record updated (source extraction): 2026-12-29
-- Source file: Botryococcus braunii.docx
+- Source file: Botryococcus braunii 2026-12-29.docx
 
 ## Species: Chlamydomonas sp. Ehrenberg 1833
 - Slug: chlamydomonas-sp
