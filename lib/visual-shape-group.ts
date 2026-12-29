@@ -45,6 +45,9 @@ const COMPLEX_IRREGULAR_SLUGS = new Set([
   "spondylosium-sp",
 ]);
 
+/** Colonial species outside the cyanobacteria, placed here by Dr. Zohary. */
+const COLONIAL_SLUGS = new Set(["botryococcus-braunii"]);
+
 /** Single cells that Dr. Zohary groups with the filaments: thin and long, a filament to the untrained eye. */
 const FILAMENT_LIKE_SLUGS = new Set(["closterium-aciculare"]);
 
@@ -89,7 +92,7 @@ export function classifyVisualShapeGroup(record: AlgaeRecord): VisualShapeGroup 
     return "coenobial";
   }
 
-  if (isColonialCyanobacterium(phylum, organization)) {
+  if (COLONIAL_SLUGS.has(record.slug) || isColonialCyanobacterium(phylum, organization)) {
     return "colonial";
   }
 

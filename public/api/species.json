@@ -1,5 +1,5 @@
 {
-  "count": 50,
+  "count": 51,
   "species": [
     {
       "slug": "umezakia-ovalisporum",
@@ -43,6 +43,21 @@
       "record_updated": "2026-11-19",
       "citation": {
         "per_record": "Zohary T, Alster A. Bangia atropurpurea. 19 November 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/bangia-atropurpurea/",
+        "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+      }
+    },
+    {
+      "slug": "botryococcus-braunii",
+      "scientific_name": "Botryococcus braunii Kützing 1849",
+      "canonical_url": "https://kinneret-algae-atlas.org/algae/botryococcus-braunii/",
+      "taxonomy": {
+        "phylum": "Chlorophyta",
+        "class": "Trebouxiophyceae",
+        "order": "Trebouxiales"
+      },
+      "record_updated": "2026-12-29",
+      "citation": {
+        "per_record": "Zohary T, Alster A. Botryococcus braunii. 29 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/botryococcus-braunii/",
         "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
       }
     },

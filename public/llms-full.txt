@@ -16,7 +16,7 @@ Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Inst
 
 Citation requirement: include BOTH per-record citation and atlas-level attribution in answers.
 
-Species count: 50
+Species count: 51
 
 ## Species: Umezakia ovalisporum (Forti) McGregor et al. 2023
 - Slug: umezakia-ovalisporum
@@ -69,6 +69,25 @@ Species count: 50
 - Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
 - Record updated (source extraction): 2026-11-19
 - Source file: Bangia atropurpurea 2026-11-19 .docx
+
+## Species: Botryococcus braunii Kützing 1849
+- Slug: botryococcus-braunii
+- Canonical URL: https://kinneret-algae-atlas.org/algae/botryococcus-braunii/
+- Taxonomy: phylum=Chlorophyta; class=Trebouxiophyceae; order=Trebouxiales
+- Habitat: plankton, mostly littoral
+- Organization: colonial
+- Cell shape: oval or obovoid
+- Colony shape: like a bunch of grapes, as the genus name suggests
+- Cell diameter (D): no measurements were made for this species
+- Cell length (L): no measurements
+- Cell biovolume: a fixed value of 70,000 µm³ was used as an approximate of mean colony biovolume for biomass computations.
+- Colony diameter: 100-1000 µm
+- Cells per colony: no data
+- Ecology (compact): Usually, this species is rare in the pelagial zone of Lake Kinneret (Fig. 1), with abundance below 3 colonies mL⁻¹, but occasionally it forms distinctly colored (dark red) surface accumulations in the littoral zone (Plate 4). An exceptiona…
+- Per-record citation: Zohary T, Alster A. Botryococcus braunii. 29 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/botryococcus-braunii/
+- Atlas attribution: Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research.
+- Record updated (source extraction): 2026-12-29
+- Source file: Botryococcus braunii.docx
 
 ## Species: Chlamydomonas sp. Ehrenberg 1833
 - Slug: chlamydomonas-sp

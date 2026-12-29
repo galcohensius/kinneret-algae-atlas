@@ -1,0 +1,31 @@
+{
+  "slug": "botryococcus-braunii",
+  "scientific_name": "Botryococcus braunii Kützing 1849",
+  "canonical_url": "https://kinneret-algae-atlas.org/algae/botryococcus-braunii/",
+  "taxonomy": {
+    "phylum": "Chlorophyta",
+    "class": "Trebouxiophyceae",
+    "order": "Trebouxiales"
+  },
+  "record_updated": "2026-12-29",
+  "citation": {
+    "per_record": "Zohary T, Alster A. Botryococcus braunii. 29 December 2026. Electronic publication. Israel Oceanographic & Limnological Research. https://kinneret-algae-atlas.org/algae/botryococcus-braunii/",
+    "atlas_attribution": "Dr. Tamar Zohary, Dr. Alla Alster. Kinneret Limnological Institute, Israel Oceanographic and Limnological Research."
+  },
+  "key_fields": {
+    "organization": "colonial",
+    "cell_shape": "oval or obovoid",
+    "colony_shape": "like a bunch of grapes, as the genus name suggests",
+    "cell_diameter_d": "no measurements were made for this species",
+    "cell_length_l": "no measurements",
+    "biovolume_per_cell": "a fixed value of 70,000 µm³ was used as an approximate of mean colony biovolume for biomass computations.",
+    "colony_diameter": "100-1000 µm",
+    "cells_per_colony": "no data"
+  },
+  "narrative": {
+    "morphology": "Colonies consist of numerous ovoid cells compactly arranged within copious pigmented (golden-brown) mucilaginous lumps that obscure the individual cells (Plates 1-3). Older cells usually have large amounts of reserve food material (oil) such that the cell contents are obscured. Colonies are often compounded by interconnecting strands of tough mucilage in between cell clusters. Cells have a cup-shaped plastid with a naked pyrenoid-like body.",
+    "ecology": "Usually, this species is rare in the pelagial zone of Lake Kinneret (Fig. 1), with abundance below 3 colonies mL⁻¹, but occasionally it forms distinctly colored (dark red) surface accumulations in the littoral zone (Plate 4). An exceptional bloom event occurred on 1 January 2000 (no-wind day) when the entire surface of Lake Kinneret was covered by a thin golden-colored film of Botryococcus braunii (Plate 5). The bloom disappeared within 2 days. This singular event wasn’t even recorded by our monitoring program as the weekly sampling missed it. While this species was always present at low concentrations, during long periods it was not counted: only 2 of the 6 analysts conducting the phytoplankton counts since 1969 - counted it (Fig. 1). Counts of this species were limited to colonies mL⁻¹ as the individual cells are often indistinguishable (Plates 1, 2, 3). For biomass computations, a fixed value of 70,000 µm³ was used as an approximate of mean colony biovolume. Botryococcus braunii occurred at all times of the year (Fig. 2).",
+    "environmental_conditions": "Botryococcus braunii abundance was indifferent to most environmental parameters recorded at the time of sampling (Fig. 3). It tends to be more abundant in the littoral zone, but we only have photographs to support that (Plate 4).",
+    "further_reading": "Banerjee A, Sharma R, Chisti Y, Banerjee U. 2022. Botryococcus braunii: a renewable source of hydrocarbons and other chemicals. Critical reviews in biotechnology 22(3):245-79.\nMetzger P, Largeau C. 2005. Botryococcus braunii: a rich source for hydrocarbons and related ether lipids. Applied microbiology and biotechnology 66(5):486-96.\nRao AR, Dayananda C, Sarada R, Shamala TR, Ravishankar GA. 2007. Effect of salinity on growth of green alga Botryococcus braunii and its constituents. Bioresource technology 98(3):560-4."
+  }
+}

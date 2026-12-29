@@ -1,5 +1,5 @@
 {
-  "count": 50,
+  "count": 51,
   "entries": [
     {
       "slug": "aulacoseira-granulata",
@@ -36,6 +36,10 @@
     {
       "slug": "spondylosium-sp",
       "searchHaystack": "spondylosium sp. brebisson ex kützing 1849 spondylosium sp. brebisson ex kützing 1849 charophyta charophytes"
+    },
+    {
+      "slug": "botryococcus-braunii",
+      "searchHaystack": "botryococcus braunii kützing 1849 botryococcus braunii kützing 1849 chlorophyta green algae"
     },
     {
       "slug": "chlamydomonas-sp",

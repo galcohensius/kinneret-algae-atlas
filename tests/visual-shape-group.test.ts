@@ -20,6 +20,7 @@ describe("visual-shape-group", () => {
     expect(classifyVisualShapeGroup(bySlug.get("microcystis-aeruginosa")!)).toBe(
       "colonial"
     );
+    expect(classifyVisualShapeGroup(bySlug.get("botryococcus-braunii")!)).toBe("colonial");
     expect(classifyVisualShapeGroup(bySlug.get("eudorina-elegans")!)).toBe("coenobial");
     expect(classifyVisualShapeGroup(bySlug.get("pandorina-morum")!)).toBe("coenobial");
     expect(classifyVisualShapeGroup(bySlug.get("gymnodinium")!)).toBe("large_flagellate");

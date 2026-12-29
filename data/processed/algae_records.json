@@ -2756,6 +2756,653 @@
     }
   },
   {
+    "scientific_name": "Botryococcus braunii Kützing 1849",
+    "images": [
+      "/algae-images/botryococcus-braunii/thumbnail-1.jpg",
+      "/algae-images/botryococcus-braunii/plate-1.jpg",
+      "/algae-images/botryococcus-braunii/plate-2.jpg",
+      "/algae-images/botryococcus-braunii/plate-3.jpg",
+      "/algae-images/botryococcus-braunii/plate-4.jpg",
+      "/algae-images/botryococcus-braunii/plate-5.jpg",
+      "/algae-images/botryococcus-braunii/figure-1.png",
+      "/algae-images/botryococcus-braunii/figure-2.png",
+      "/algae-images/botryococcus-braunii/figure-3.png"
+    ],
+    "image_captions": [
+      "",
+      "Plate 1. Reddish and golden-colored colonies of Botryococcus braunii from Lake Kinneret viewed at low-mag. Note mucilage around colony boundary. Photo by Alla Alster, August 2022.",
+      "Plate 2. Brownish colonies of Botryococcus braunii from Lake Kinneret viewed at low-mag. Note mucilage around colony boundary. Photo by Alla Alster, August 2006.",
+      "Plate 3. A colony of Botryococcus braunii, showing the difficulty in counting individual cells. Photo by Alla Alster, August 2006.",
+      "Plate 4. Surface accumulations of reddish Botryococcus braunii colonies at a lee shore. Photo by Moti Diamant, April 2023.",
+      "Plate 5. On 1 January 2000 Lake Kinneret was covered by a thin golden-colored surface film of Botryococcus braunii. Photo taken from our research vessel by Tamar Zohary.",
+      "Figure 1. Time series of Botryococcus braunii mean epilimnion abundance (colonies mL⁻¹), Lake Kinneret, 1970-2020. The long periods of zero values (1970-1972; 1976-2014) are a result of an Analyst Effect: those are periods when most likely this species was occasionally present, in low concentrations, but wasn’t counted.",
+      "Figure 2. The annual pattern of water column abundance of B. braunii, based on data for 2015-2020. Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th percentiles - top bars.",
+      "Figure 3. Botryococcus braunii abundance (colonies mL⁻¹) vs. environmental parameters recorded at the site and time of sampling, showing indifference to water temperature, mixing depth (zₘᵢₓ), ambient chloride (Cl), dissolved organic N (DON), ammonium (NH4) and total dissolved P (TDP)."
+    ],
+    "image_captions_rich": [
+      [],
+      [
+        {
+          "text": "Plate 1. Reddish and golden-colored colonies of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " from Lake Kinneret viewed at low-mag. Note mucilage around colony boundary. Photo by Alla Alster, August 2022.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 2. Brownish colonies of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " from Lake Kinneret viewed at low-mag. Note mucilage around colony boundary. Photo by Alla Alster, August 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 3. A colony of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ", showing the difficulty in counting individual cells. Photo by Alla Alster, August 2006.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 4. Surface accumulations of reddish ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " colonies at a lee shore. Photo by Moti Diamant, April 2023.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Plate 5. On 1 January 2000 Lake Kinneret was covered by a thin golden-colored surface film of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ". Photo taken from our research vessel by Tamar Zohary.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 1. Time series of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " mean epilimnion abundance (colonies mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": "), Lake Kinneret, 1970-2020. The long periods of zero values (1970-1972; 1976-2014) are a result of an Analyst Effect: those are periods when most likely this species was occasionally present, in low concentrations, but wasn’t counted.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 2. The annual pattern of water column abundance of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "B.",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ", based on data for 2015-2020. Statistics shown are median – middle line; 25th to 75th percentiles – box content; 90th percentiles - top bars.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Figure 3. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " abundance (colonies mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ") vs. environmental parameters recorded at the site and time of sampling, showing indifference to water temperature, mixing depth (z",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "mix",
+          "italic": false,
+          "bold": false,
+          "subscript": true
+        },
+        {
+          "text": "), ambient chloride (Cl), dissolved organic N (DON), ammonium (NH4) and total dissolved P (TDP).",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    ],
+    "sections": {
+      "phylum": "Chlorophyta",
+      "class": "Trebouxiophyceae",
+      "order": "Trebouxiales",
+      "habitat": "plankton, mostly littoral",
+      "organization": "colonial",
+      "color": "green, yellow, orange, red or brown",
+      "cell_shape": "oval or obovoid",
+      "colony_shape": "like a bunch of grapes, as the genus name suggests",
+      "cell_diameter_d": "no measurements were made for this species",
+      "cell_length_l": "no measurements",
+      "biovolume_per_cell": "a fixed value of 70,000 µm³ was used as an approximate of mean colony biovolume for biomass computations.",
+      "colony_diameter": "100-1000 µm",
+      "cells_per_colony": "no data",
+      "genus_name_meaning": "Botryococcus - from Greek: botrys (bunch of grapes) + kokkos (berry), referring to the grape-like arrangement of cells in colonies.",
+      "species_name_meaning": "braunii named after the botanist Alexander Braun (1805-1877).",
+      "morphological_features": "Colonies consist of numerous ovoid cells compactly arranged within copious pigmented (golden-brown) mucilaginous lumps that obscure the individual cells (Plates 1-3). Older cells usually have large amounts of reserve food material (oil) such that the cell contents are obscured. Colonies are often compounded by interconnecting strands of tough mucilage in between cell clusters. Cells have a cup-shaped plastid with a naked pyrenoid-like body.",
+      "distinctive_attributes": "red-brown floating pigmented colonies in which individual cells are difficult to see",
+      "ecology": "Usually, this species is rare in the pelagial zone of Lake Kinneret (Fig. 1), with abundance below 3 colonies mL⁻¹, but occasionally it forms distinctly colored (dark red) surface accumulations in the littoral zone (Plate 4). An exceptional bloom event occurred on 1 January 2000 (no-wind day) when the entire surface of Lake Kinneret was covered by a thin golden-colored film of Botryococcus braunii (Plate 5). The bloom disappeared within 2 days. This singular event wasn’t even recorded by our monitoring program as the weekly sampling missed it. While this species was always present at low concentrations, during long periods it was not counted: only 2 of the 6 analysts conducting the phytoplankton counts since 1969 - counted it (Fig. 1). Counts of this species were limited to colonies mL⁻¹ as the individual cells are often indistinguishable (Plates 1, 2, 3). For biomass computations, a fixed value of 70,000 µm³ was used as an approximate of mean colony biovolume. Botryococcus braunii occurred at all times of the year (Fig. 2).",
+      "physiological_features": "Botryococcus braunii is known as a rich source of hydrocarbons, carotenoids and related ether lipids (Banerjee et al. 2022; Metzger and Largeau 2005) and hence heavily used in biotechnology research and industry. Salinity greatly impacted the bioproduction of those chemicals (Rao et al 2006).",
+      "environmental_conditions": "Botryococcus braunii abundance was indifferent to most environmental parameters recorded at the time of sampling (Fig. 3). It tends to be more abundant in the littoral zone, but we only have photographs to support that (Plate 4).",
+      "further_reading": "Banerjee A, Sharma R, Chisti Y, Banerjee U. 2022. Botryococcus braunii: a renewable source of hydrocarbons and other chemicals. Critical reviews in biotechnology 22(3):245-79.\nMetzger P, Largeau C. 2005. Botryococcus braunii: a rich source for hydrocarbons and related ether lipids. Applied microbiology and biotechnology 66(5):486-96.\nRao AR, Dayananda C, Sarada R, Shamala TR, Ravishankar GA. 2007. Effect of salinity on growth of green alga Botryococcus braunii and its constituents. Bioresource technology 98(3):560-4."
+    },
+    "sections_rich": {
+      "phylum": [
+        {
+          "text": "Chlorophyta",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "class": [
+        {
+          "text": "Trebouxiophyceae",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "order": [
+        {
+          "text": "Trebouxiales",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "habitat": [
+        {
+          "text": "plankton, mostly littoral",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "organization": [
+        {
+          "text": "colonial",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "color": [
+        {
+          "text": "green, yellow, orange, red or brown",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_shape": [
+        {
+          "text": "oval or obovoid",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "colony_shape": [
+        {
+          "text": "like a bunch of grapes, as the genus name suggests",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_diameter_d": [
+        {
+          "text": "no measurements were made for this species",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cell_length_l": [
+        {
+          "text": "no measurements",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "biovolume_per_cell": [
+        {
+          "text": "a fixed value of 70,000 µm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " was used as an approximate of mean colony biovolume for biomass computations.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "colony_diameter": [
+        {
+          "text": "100-1000 µm",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "cells_per_colony": [
+        {
+          "text": "no data",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "genus_name_meaning": [
+        {
+          "text": "Botryococcus - from Greek: ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "botrys",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " (bunch of grapes) + ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "kokkos",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " (berry), referring to the grape-like arrangement of cells in colonies.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "species_name_meaning": [
+        {
+          "text": "braunii named after the botanist Alexander Braun (1805-1877).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "morphological_features": [
+        {
+          "text": "Colonies consist of numerous ovoid cells compactly arranged within copious pigmented (golden-brown) mucilaginous lumps that obscure the individual cells (Plates 1-3). Older cells usually have large amounts of reserve food material (oil) such that the cell contents are obscured. Colonies are often compounded by interconnecting strands of tough mucilage in between cell clusters. Cells have a cup-shaped plastid with a naked pyrenoid-like body.",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "distinctive_attributes": [
+        {
+          "text": "red-brown floating pigmented colonies in which individual cells are difficult to see",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "ecology": [
+        {
+          "text": "Usually, this species is rare in the pelagial zone of Lake Kinneret (Fig. 1), with abundance below 3 colonies mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": ", but occasionally it forms distinctly colored (dark red) surface accumulations in the littoral zone (Plate 4). An exceptional bloom event occurred on 1 January 2000 (no-wind day) when the entire surface of Lake Kinneret was covered by a thin golden-colored film of ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " (Plate 5). The bloom disappeared within 2 days. This singular event wasn’t even recorded by our monitoring program as the weekly sampling missed it. While this species was always present at low concentrations, during long periods it was not counted: only 2 of the 6 analysts conducting the phytoplankton counts since 1969 - counted it (Fig. 1). Counts of this species were limited to colonies mL",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "-1",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " as the individual cells are often indistinguishable (Plates 1, 2, 3). For biomass computations, a fixed value of 70,000 µm",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "3",
+          "italic": false,
+          "bold": false,
+          "superscript": true
+        },
+        {
+          "text": " was used as an approximate of mean colony biovolume. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " occurred at all times of the year (Fig. 2).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "physiological_features": [
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " is known as a rich source of hydrocarbons, carotenoids and related ether lipids (Banerjee et al. 2022; Metzger and Largeau 2005) and hence heavily used in biotechnology research and industry. Salinity greatly impacted the bioproduction of those chemicals (Rao et al 2006).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "environmental_conditions": [
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " abundance was indifferent to most environmental parameters recorded at the time of sampling (Fig. 3). It tends to be more abundant in the littoral zone, but we only have photographs to support that (Plate 4).",
+          "italic": false,
+          "bold": false
+        }
+      ],
+      "further_reading": [
+        {
+          "text": "Banerjee A, Sharma R, Chisti Y, Banerjee U. 2022. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ": a renewable source of hydrocarbons and other chemicals. Critical reviews in biotechnology 22(3):245-79.\nMetzger P, Largeau C. 2005. ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": ": a rich source for hydrocarbons and related ether lipids. Applied microbiology and biotechnology 66(5):486-96.\nRao AR, Dayananda C, Sarada R, Shamala TR, Ravishankar GA. 2007. Effect of salinity on growth of green alga ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "Botryococcus",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "italic": false,
+          "bold": false
+        },
+        {
+          "text": "braunii",
+          "italic": true,
+          "bold": false
+        },
+        {
+          "text": " and its constituents. Bioresource technology 98(3):560-4.",
+          "italic": false,
+          "bold": false
+        }
+      ]
+    },
+    "metadata": {
+      "source_file": "Botryococcus braunii.docx",
+      "record_updated": "2026-12-29"
+    }
+  },
+  {
     "scientific_name": "Chlamydomonas sp. Ehrenberg 1833",
     "images": [
       "/algae-images/chlamydomonas-sp/thumbnail-1.jpg",
